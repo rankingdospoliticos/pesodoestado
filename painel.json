@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-02T15:07:20.223Z",
+ "geradoEm": "2026-12-03T17:17:25.218Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-02T15:07:32.041Z",
-   "duracaoMs": 11817
+   "coletadoEm": "2026-12-03T17:17:41.226Z",
+   "duracaoMs": 16007
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-02T15:07:36.860Z",
-   "duracaoMs": 4818
+   "coletadoEm": "2026-12-03T17:17:45.935Z",
+   "duracaoMs": 4709
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-02T15:08:16.035Z",
-   "duracaoMs": 39175
+   "coletadoEm": "2026-12-03T17:17:58.507Z",
+   "duracaoMs": 12572
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-02T15:08:16.306Z",
-   "duracaoMs": 271
+   "coletadoEm": "2026-12-03T17:17:59.082Z",
+   "duracaoMs": 575
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-02T15:15:46.768Z",
-   "duracaoMs": 450462
+   "coletadoEm": "2026-12-03T17:20:47.687Z",
+   "duracaoMs": 168605
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-02T15:07:20.223Z"
+   "verificadoEm": "2026-12-03T17:17:25.218Z"
   }
  },
  "dados": {
@@ -1114,7 +1114,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-02",
+     "data": "2026-12-03",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
@@ -1137,7 +1137,7 @@
    "deputadosComGasto": 565,
    "mediaPorDeputado": 296064,
    "ultimaDataDocumento": "2026-12-01",
-   "arquivoAtualizadoEm": "Wed, 02 Dec 2026 06:39:48 GMT",
+   "arquivoAtualizadoEm": "Thu, 03 Dec 2026 06:42:17 GMT",
    "porMes": [
     {
      "mes": 1,
@@ -1600,11 +1600,11 @@
    "url": "https://www12.senado.leg.br/transparencia",
    "ceaps": {
     "ano": 2026,
-    "total": 28869435,
-    "lancamentos": 17513,
+    "total": 29033687,
+    "lancamentos": 17654,
     "senadoresComGasto": 91,
-    "mediaPorSenador": 317247,
-    "ultimaDataDocumento": "2026-11-26",
+    "mediaPorSenador": 319052,
+    "ultimaDataDocumento": "2026-11-28",
     "porMes": [
      {
       "mes": 1,
@@ -1628,45 +1628,45 @@
      },
      {
       "mes": 6,
-      "valor": 2800558
+      "valor": 2800557
      },
      {
       "mes": 7,
-      "valor": 2701700
+      "valor": 2702000
      },
      {
       "mes": 8,
-      "valor": 2525780
+      "valor": 2529614
      },
      {
       "mes": 9,
-      "valor": 1959987
+      "valor": 1962821
      },
      {
       "mes": 10,
-      "valor": 2555609
+      "valor": 2589790
      },
      {
       "mes": 11,
-      "valor": 966073
+      "valor": 1089178
      }
     ],
     "porTipo": [
      {
       "nome": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-      "valor": 7614423
+      "valor": 7687764
      },
      {
       "nome": "Passagens aéreas, aquáticas e terrestres nacionais",
-      "valor": 5783504
+      "valor": 5816977
      },
      {
       "nome": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-      "valor": 5431264
+      "valor": 5462586
      },
      {
       "nome": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-      "valor": 4688527
+      "valor": 4712862
      },
      {
       "nome": "Divulgação da atividade parlamentar",
@@ -1674,7 +1674,7 @@
      },
      {
       "nome": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-      "valor": 1129842
+      "valor": 1131624
      },
      {
       "nome": "Não informado",
@@ -1688,19 +1688,19 @@
     "porPartido": [
      {
       "nome": "PSD",
-      "valor": 4896713
+      "valor": 4903572
      },
      {
       "nome": "PL",
-      "valor": 4779397
+      "valor": 4819804
      },
      {
       "nome": "PT",
-      "valor": 3841056
+      "valor": 3847790
      },
      {
       "nome": "PP",
-      "valor": 2724753
+      "valor": 2781540
      },
      {
       "nome": "MDB",
@@ -1708,19 +1708,19 @@
      },
      {
       "nome": "REPUBLICANOS",
-      "valor": 1894509
+      "valor": 1908483
      },
      {
       "nome": "PSB",
-      "valor": 1692890
+      "valor": 1703088
      },
      {
       "nome": "PODE",
-      "valor": 1356759
+      "valor": 1370790
      },
      {
       "nome": "UNIÃO",
-      "valor": 895635
+      "valor": 895800
      },
      {
       "nome": "AVANTE",
@@ -1728,27 +1728,27 @@
      },
      {
       "nome": "PSDB",
-      "valor": 316458
+      "valor": 317148
      },
      {
       "nome": "S/Partido",
-      "valor": 173161
+      "valor": 174504
      }
     ],
     "maioresGastos": [
-     {
-      "id": 5525,
-      "nome": "OMAR AZIZ",
-      "partido": "PSD",
-      "uf": "AM",
-      "valor": 538583
-     },
      {
       "id": 4811,
       "nome": "LAÉRCIO OLIVEIRA",
       "partido": "PP",
       "uf": "SE",
-      "valor": 537578
+      "valor": 556333
+     },
+     {
+      "id": 5525,
+      "nome": "OMAR AZIZ",
+      "partido": "PSD",
+      "uf": "AM",
+      "valor": 543758
      },
      {
       "id": 5012,
@@ -1772,11 +1772,32 @@
       "valor": 501566
      },
      {
+      "id": 5988,
+      "nome": "SORAYA THRONICKE",
+      "partido": "PSB",
+      "uf": "MS",
+      "valor": 500368
+     },
+     {
       "id": 5985,
       "nome": "NELSINHO TRAD",
       "partido": "",
       "uf": "",
       "valor": 499728
+     },
+     {
+      "id": 6341,
+      "nome": "HAMILTON MOURÃO",
+      "partido": "REPUBLICANOS",
+      "uf": "RS",
+      "valor": 497386
+     },
+     {
+      "id": 1173,
+      "nome": "WELLINGTON FAGUNDES",
+      "partido": "PL",
+      "uf": "MT",
+      "valor": 497089
      },
      {
       "id": 5718,
@@ -1786,11 +1807,11 @@
       "valor": 493753
      },
      {
-      "id": 5988,
-      "nome": "SORAYA THRONICKE",
-      "partido": "PSB",
-      "uf": "MS",
-      "valor": 490170
+      "id": 825,
+      "nome": "PAULO PAIM",
+      "partido": "PT",
+      "uf": "RS",
+      "valor": 491975
      },
      {
       "id": 5008,
@@ -1800,32 +1821,11 @@
       "valor": 489005
      },
      {
-      "id": 1173,
-      "nome": "WELLINGTON FAGUNDES",
-      "partido": "PL",
-      "uf": "MT",
-      "valor": 488654
-     },
-     {
       "id": 5352,
       "nome": "ROGÉRIO CARVALHO",
       "partido": "PT",
       "uf": "SE",
       "valor": 487537
-     },
-     {
-      "id": 825,
-      "nome": "PAULO PAIM",
-      "partido": "PT",
-      "uf": "RS",
-      "valor": 485242
-     },
-     {
-      "id": 6341,
-      "nome": "HAMILTON MOURÃO",
-      "partido": "REPUBLICANOS",
-      "uf": "RS",
-      "valor": 484042
      },
      {
       "id": 5926,
@@ -1860,7 +1860,14 @@
       "nome": "JAYME CAMPOS",
       "partido": "UNIÃO",
       "uf": "MT",
-      "valor": 464242
+      "valor": 464407
+     },
+     {
+      "id": 6331,
+      "nome": "SERGIO MORO",
+      "partido": "PL",
+      "uf": "PR",
+      "valor": 462366
      },
      {
       "id": 6340,
@@ -1868,13 +1875,6 @@
       "partido": "PL",
       "uf": "RO",
       "valor": 458816
-     },
-     {
-      "id": 5385,
-      "nome": "IRAJÁ",
-      "partido": "PSD",
-      "uf": "TO",
-      "valor": 457010
      }
     ]
    },
@@ -1888,15 +1888,15 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6699,
+    "ativos": 6698,
     "porVinculo": {
      "EFETIVO": 2358,
-     "COMISSIONADO": 4202,
+     "COMISSIONADO": 4201,
      "PARLAMENTAR": 84,
      "REQUISITADO": 55
     }
    },
-   "terceirizados": 3172,
+   "terceirizados": 3173,
    "moradia": {
     "imovelFuncional": 63,
     "auxilioMoradia": 1,
