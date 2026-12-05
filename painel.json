@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-05T02:54:21.116Z",
+ "geradoEm": "2026-12-05T11:55:59.273Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-05T02:54:33.476Z",
-   "duracaoMs": 12359
+   "coletadoEm": "2026-12-05T11:56:10.954Z",
+   "duracaoMs": 11680
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-05T02:54:37.461Z",
-   "duracaoMs": 3985
+   "coletadoEm": "2026-12-05T11:56:14.857Z",
+   "duracaoMs": 3902
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-05T02:54:52.402Z",
-   "duracaoMs": 14940
+   "coletadoEm": "2026-12-05T11:56:40.861Z",
+   "duracaoMs": 26004
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-05T02:54:52.782Z",
-   "duracaoMs": 380
+   "coletadoEm": "2026-12-05T11:56:41.032Z",
+   "duracaoMs": 171
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-05T02:54:53.052Z",
-   "duracaoMs": 270
+   "coletadoEm": "2026-12-05T11:56:41.607Z",
+   "duracaoMs": 575
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-05T02:54:21.116Z"
+   "verificadoEm": "2026-12-05T11:55:59.273Z"
   }
  },
  "dados": {
@@ -1137,7 +1137,7 @@
    "deputadosComGasto": 565,
    "mediaPorDeputado": 300620,
    "ultimaDataDocumento": "2026-12-03",
-   "arquivoAtualizadoEm": "Fri, 04 Dec 2026 06:35:39 GMT",
+   "arquivoAtualizadoEm": "Sat, 05 Dec 2026 06:36:38 GMT",
    "porMes": [
     {
      "mes": 1,
@@ -1888,15 +1888,15 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6698,
+    "ativos": 6692,
     "porVinculo": {
      "EFETIVO": 2357,
-     "COMISSIONADO": 4202,
+     "COMISSIONADO": 4196,
      "PARLAMENTAR": 84,
      "REQUISITADO": 55
     }
    },
-   "terceirizados": 3174,
+   "terceirizados": 3170,
    "moradia": {
     "imovelFuncional": 63,
     "auxilioMoradia": 1,
