@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-08T18:22:42.256Z",
+ "geradoEm": "2026-12-09T05:42:39.331Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-08T18:23:03.973Z",
-   "duracaoMs": 21716
+   "coletadoEm": "2026-12-09T05:42:52.248Z",
+   "duracaoMs": 12916
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-08T18:23:09.486Z",
-   "duracaoMs": 5513
+   "coletadoEm": "2026-12-09T05:43:03.976Z",
+   "duracaoMs": 11727
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-08T18:23:37.618Z",
-   "duracaoMs": 28132
+   "coletadoEm": "2026-12-09T05:43:31.297Z",
+   "duracaoMs": 27321
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-08T18:23:37.929Z",
-   "duracaoMs": 311
+   "coletadoEm": "2026-12-09T05:43:32.005Z",
+   "duracaoMs": 708
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-08T18:23:38.152Z",
-   "duracaoMs": 222
+   "coletadoEm": "2026-12-09T05:45:35.086Z",
+   "duracaoMs": 123081
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-08T18:22:42.256Z"
+   "verificadoEm": "2026-12-09T05:42:39.331Z"
   }
  },
  "dados": {
@@ -1114,7 +1114,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-08",
+     "data": "2026-12-09",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
@@ -1628,7 +1628,7 @@
      },
      {
       "mes": 6,
-      "valor": 2800557
+      "valor": 2800558
      },
      {
       "mes": 7,
@@ -1892,11 +1892,11 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6698,
+    "ativos": 6692,
     "porVinculo": {
      "EFETIVO": 2358,
-     "COMISSIONADO": 4201,
-     "PARLAMENTAR": 84,
+     "COMISSIONADO": 4196,
+     "PARLAMENTAR": 83,
      "REQUISITADO": 55
     }
    },
