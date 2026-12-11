@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-10T09:34:55.646Z",
+ "geradoEm": "2026-12-11T05:51:31.200Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-10T09:35:05.119Z",
-   "duracaoMs": 9472
+   "coletadoEm": "2026-12-11T05:51:45.398Z",
+   "duracaoMs": 14197
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-10T09:35:10.158Z",
-   "duracaoMs": 5039
+   "coletadoEm": "2026-12-11T05:51:50.298Z",
+   "duracaoMs": 4899
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-10T09:35:53.313Z",
-   "duracaoMs": 43156
+   "coletadoEm": "2026-12-11T05:52:03.832Z",
+   "duracaoMs": 13535
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-10T09:35:53.640Z",
-   "duracaoMs": 326
+   "coletadoEm": "2026-12-11T05:52:04.746Z",
+   "duracaoMs": 913
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-10T09:35:56.518Z",
-   "duracaoMs": 2877
+   "coletadoEm": "2026-12-11T05:54:32.495Z",
+   "duracaoMs": 147748
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-10T09:34:55.646Z"
+   "verificadoEm": "2026-12-11T05:51:31.200Z"
   }
  },
  "dados": {
@@ -1114,7 +1114,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-10",
+     "data": "2026-12-11",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
@@ -1896,15 +1896,15 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6695,
+    "ativos": 6694,
     "porVinculo": {
      "EFETIVO": 2358,
-     "COMISSIONADO": 4199,
+     "COMISSIONADO": 4198,
      "PARLAMENTAR": 83,
      "REQUISITADO": 55
     }
    },
-   "terceirizados": 3162,
+   "terceirizados": 3161,
    "moradia": {
     "imovelFuncional": 63,
     "auxilioMoradia": 2,
