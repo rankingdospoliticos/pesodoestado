@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-11T05:51:31.200Z",
+ "geradoEm": "2026-12-11T23:27:41.605Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-11T05:51:45.398Z",
-   "duracaoMs": 14197
+   "coletadoEm": "2026-12-11T23:27:51.551Z",
+   "duracaoMs": 9945
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-11T05:51:50.298Z",
-   "duracaoMs": 4899
+   "coletadoEm": "2026-12-11T23:27:56.421Z",
+   "duracaoMs": 4870
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-11T05:52:03.832Z",
-   "duracaoMs": 13535
+   "coletadoEm": "2026-12-11T23:28:33.073Z",
+   "duracaoMs": 36652
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-11T05:52:04.746Z",
-   "duracaoMs": 913
+   "coletadoEm": "2026-12-11T23:28:33.479Z",
+   "duracaoMs": 405
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-11T05:54:32.495Z",
-   "duracaoMs": 147748
+   "coletadoEm": "2026-12-11T23:29:21.026Z",
+   "duracaoMs": 47547
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-11T05:51:31.200Z"
+   "verificadoEm": "2026-12-11T23:27:41.605Z"
   }
  },
  "dados": {
@@ -1124,90 +1124,90 @@
     "nome": "IPCA acumulado em 12 meses",
     "unidade": "%",
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 4.63
+     "data": "2026-11-01",
+     "valor": 4.82
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=13522"
    }
   },
   "camara": {
    "ano": 2026,
-   "total": 176290064,
-   "lancamentos": 134764,
+   "total": 175913442,
+   "lancamentos": 136066,
    "deputadosComGasto": 565,
-   "mediaPorDeputado": 312018,
-   "ultimaDataDocumento": "2026-12-09",
-   "arquivoAtualizadoEm": "Thu, 10 Dec 2026 06:32:17 GMT",
+   "mediaPorDeputado": 311351,
+   "ultimaDataDocumento": "2026-12-10",
+   "arquivoAtualizadoEm": "Fri, 11 Dec 2026 06:45:45 GMT",
    "porMes": [
     {
      "mes": 1,
-     "valor": 17194908
+     "valor": 17056744
     },
     {
      "mes": 2,
-     "valor": 18485518
+     "valor": 18327980
     },
     {
      "mes": 3,
-     "valor": 21142286
+     "valor": 20996700
     },
     {
      "mes": 4,
-     "valor": 20897761
+     "valor": 20719015
     },
     {
      "mes": 5,
-     "valor": 23557941
+     "valor": 23404736
     },
     {
      "mes": 6,
-     "valor": 12845610
+     "valor": 12690614
     },
     {
      "mes": 7,
-     "valor": 11503696
+     "valor": 11351034
     },
     {
      "mes": 8,
-     "valor": 9938573
+     "valor": 9788974
     },
     {
      "mes": 9,
-     "valor": 8411642
+     "valor": 8310657
     },
     {
      "mes": 10,
-     "valor": 20530960
+     "valor": 20604448
     },
     {
      "mes": 11,
-     "valor": 11242189
+     "valor": 11937085
     },
     {
      "mes": 12,
-     "valor": 538981
+     "valor": 725455
     }
    ],
    "porCategoria": [
     {
      "nome": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR",
-     "valor": 69346911
+     "valor": 69890447
     },
     {
      "nome": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
-     "valor": 41239788
+     "valor": 41581935
     },
     {
      "nome": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
-     "valor": 30421450
+     "valor": 30534258
     },
     {
      "nome": "COMBUSTÍVEIS E LUBRIFICANTES",
-     "valor": 20932810
+     "valor": 21063304
     },
     {
      "nome": "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL",
-     "valor": 4193446
+     "valor": 4198376
     },
     {
      "nome": "LOCAÇÃO OU FRETAMENTO DE AERONAVES",
@@ -1215,19 +1215,19 @@
     },
     {
      "nome": "TELEFONIA",
-     "valor": 2389556
+     "valor": 2399634
     },
     {
      "nome": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA",
-     "valor": 1332971
+     "valor": 1364510
     },
     {
      "nome": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
-     "valor": 1277092
+     "valor": 1279659
     },
     {
      "nome": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
-     "valor": 1000146
+     "valor": 1004775
     },
     {
      "nome": "PASSAGEM AÉREA - REEMBOLSO",
@@ -1241,173 +1241,173 @@
    "porPartido": [
     {
      "nome": "PL",
-     "valor": 31051036
+     "valor": 30950015
     },
     {
      "nome": "PT",
-     "valor": 23497369
+     "valor": 23432156
     },
     {
      "nome": "UNIÃO",
-     "valor": 19432693
+     "valor": 19482961
     },
     {
      "nome": "PP",
-     "valor": 16699835
+     "valor": 16532635
     },
     {
      "nome": "PSD",
-     "valor": 16275273
+     "valor": 16240821
     },
     {
      "nome": "REPUBLICANOS",
-     "valor": 14441826
+     "valor": 14455721
     },
     {
      "nome": "MDB",
-     "valor": 12411068
+     "valor": 12410808
     },
     {
      "nome": "PODE",
-     "valor": 10415785
+     "valor": 10381529
     },
     {
      "nome": "PSDB",
-     "valor": 5927837
+     "valor": 5893701
     },
     {
      "nome": "PSB",
-     "valor": 5381268
+     "valor": 5333461
     },
     {
      "nome": "PCdoB",
-     "valor": 3757492
-    },
-    {
-     "nome": "PSOL",
-     "valor": 3590644
+     "valor": 3777229
     },
     {
      "nome": "PDT",
-     "valor": 3488759
+     "valor": 3577218
+    },
+    {
+     "nome": "PSOL",
+     "valor": 3543572
     },
     {
      "nome": "PV",
-     "valor": 2359365
+     "valor": 2360081
     },
     {
      "nome": "SOLIDARIEDADE",
-     "valor": 1466861
+     "valor": 1464163
     }
    ],
    "porUF": [
     {
      "nome": "SP",
-     "valor": 22208460
+     "valor": 21957499
     },
     {
      "nome": "MG",
-     "valor": 18383541
+     "valor": 18454124
     },
     {
      "nome": "RJ",
-     "valor": 14432913
+     "valor": 14376100
     },
     {
      "nome": "BA",
-     "valor": 14203555
+     "valor": 14272758
     },
     {
      "nome": "RS",
-     "valor": 10995236
+     "valor": 10971673
     },
     {
      "nome": "PR",
-     "valor": 10795729
+     "valor": 10851036
     },
     {
      "nome": "PE",
-     "valor": 8837159
+     "valor": 8820560
     },
     {
      "nome": "CE",
-     "valor": 7343468
+     "valor": 7297155
     },
     {
      "nome": "GO",
-     "valor": 6169399
+     "valor": 6131148
     },
     {
      "nome": "MA",
-     "valor": 5585342
+     "valor": 5572664
     },
     {
      "nome": "SC",
-     "valor": 5091829
+     "valor": 5072634
     },
     {
      "nome": "PA",
-     "valor": 4692545
+     "valor": 4703495
     },
     {
      "nome": "PB",
-     "valor": 4577330
-    },
-    {
-     "nome": "RR",
-     "valor": 3658272
+     "valor": 4560098
     },
     {
      "nome": "PI",
-     "valor": 3609246
+     "valor": 3644274
+    },
+    {
+     "nome": "RR",
+     "valor": 3630980
     },
     {
      "nome": "AC",
-     "valor": 3541977
-    },
-    {
-     "nome": "ES",
-     "valor": 3471466
+     "valor": 3466372
     },
     {
      "nome": "MS",
-     "valor": 3402538
+     "valor": 3404091
+    },
+    {
+     "nome": "ES",
+     "valor": 3340729
     },
     {
      "nome": "RN",
-     "valor": 3319798
-    },
-    {
-     "nome": "RO",
-     "valor": 3038145
+     "valor": 3301458
     },
     {
      "nome": "TO",
-     "valor": 3032462
+     "valor": 3055327
+    },
+    {
+     "nome": "RO",
+     "valor": 3039055
     },
     {
      "nome": "MT",
-     "valor": 2751926
+     "valor": 2784846
     },
     {
      "nome": "AP",
-     "valor": 2730200
+     "valor": 2778600
     },
     {
      "nome": "SE",
-     "valor": 2562323
+     "valor": 2553427
     },
     {
      "nome": "AM",
-     "valor": 2466373
+     "valor": 2466773
     },
     {
      "nome": "AL",
-     "valor": 2213924
+     "valor": 2215076
     },
     {
      "nome": "DF",
-     "valor": 2098147
+     "valor": 2111947
     }
    ],
    "porFornecedor": [
@@ -1417,7 +1417,7 @@
     },
     {
      "nome": "PANTANAL-VEICULOS LTDA",
-     "valor": 1692880
+     "valor": 1705450
     },
     {
      "nome": "PANTANAL VEÍCULOS LTDA",
@@ -1425,15 +1425,15 @@
     },
     {
      "nome": "NOVACAR LOCADORA DE VEICULOS LTDA",
-     "valor": 1357345
+     "valor": 1357745
     },
     {
      "nome": "SUPREMA MOBILIDADE LTDA",
-     "valor": 1255195
+     "valor": 1286695
     },
     {
      "nome": "LOCALIZA RENT A CAR SA",
-     "valor": 916217
+     "valor": 942824
     },
     {
      "nome": "ELDORADO COMUNICACAO E JORNALISMO LTDA",
@@ -1441,7 +1441,7 @@
     },
     {
      "nome": "TELEFONICA BRASIL S.A.",
-     "valor": 634517
+     "valor": 640353
     },
     {
      "nome": "CELULAR FUNCIONAL",
@@ -1458,14 +1458,28 @@
      "nome": "Gabriel Mota",
      "partido": "UNIÃO",
      "uf": "RR",
-     "valor": 643565
+     "valor": 645649
     },
     {
      "id": 220544,
      "nome": "Antonio Andrade",
      "partido": "PSDB",
      "uf": "TO",
-     "valor": 632159
+     "valor": 638159
+    },
+    {
+     "id": 220536,
+     "nome": "Zé Haroldo Cathedral",
+     "partido": "UNIÃO",
+     "uf": "RR",
+     "valor": 617617
+    },
+    {
+     "id": 220538,
+     "nome": "Albuquerque",
+     "partido": "REPUBLICANOS",
+     "uf": "RR",
+     "valor": 593378
     },
     {
      "id": 230768,
@@ -1473,6 +1487,13 @@
      "partido": "PP",
      "uf": "AC",
      "valor": 588493
+    },
+    {
+     "id": 74374,
+     "nome": "Geraldo Resende",
+     "partido": "UNIÃO",
+     "uf": "MS",
+     "valor": 588164
     },
     {
      "id": 74454,
@@ -1486,7 +1507,7 @@
      "nome": "Rodolfo Nogueira",
      "partido": "PL",
      "uf": "MS",
-     "valor": 585108
+     "valor": 585568
     },
     {
      "id": 191923,
@@ -1494,27 +1515,6 @@
      "partido": "PT",
      "uf": "PI",
      "valor": 582352
-    },
-    {
-     "id": 220538,
-     "nome": "Albuquerque",
-     "partido": "REPUBLICANOS",
-     "uf": "RR",
-     "valor": 576278
-    },
-    {
-     "id": 74374,
-     "nome": "Geraldo Resende",
-     "partido": "UNIÃO",
-     "uf": "MS",
-     "valor": 573736
-    },
-    {
-     "id": 220536,
-     "nome": "Zé Haroldo Cathedral",
-     "partido": "UNIÃO",
-     "uf": "RR",
-     "valor": 569617
     },
     {
      "id": 74090,
@@ -1528,28 +1528,35 @@
      "nome": "Diego Garcia",
      "partido": "UNIÃO",
      "uf": "PR",
-     "valor": 566811
-    },
-    {
-     "id": 178993,
-     "nome": "Carlos Henrique Gaguim",
-     "partido": "UNIÃO",
-     "uf": "TO",
-     "valor": 552287
-    },
-    {
-     "id": 73768,
-     "nome": "Dilceu Sperafico",
-     "partido": "PP",
-     "uf": "PR",
-     "valor": 551707
+     "valor": 567340
     },
     {
      "id": 204457,
      "nome": "Juninho do Pneu",
      "partido": "PSDB",
      "uf": "RJ",
-     "valor": 551508
+     "valor": 555279
+    },
+    {
+     "id": 160635,
+     "nome": "Ruy Carneiro",
+     "partido": "PODE",
+     "uf": "PB",
+     "valor": 554342
+    },
+    {
+     "id": 73768,
+     "nome": "Dilceu Sperafico",
+     "partido": "PP",
+     "uf": "PR",
+     "valor": 553707
+    },
+    {
+     "id": 178993,
+     "nome": "Carlos Henrique Gaguim",
+     "partido": "UNIÃO",
+     "uf": "TO",
+     "valor": 552641
     },
     {
      "id": 160556,
@@ -1557,6 +1564,13 @@
      "partido": "PT",
      "uf": "MG",
      "valor": 543362
+    },
+    {
+     "id": 204449,
+     "nome": "Nelson Barbudo",
+     "partido": "PODE",
+     "uf": "MT",
+     "valor": 539876
     },
     {
      "id": 220561,
@@ -1573,25 +1587,11 @@
      "valor": 538276
     },
     {
-     "id": 160635,
-     "nome": "Ruy Carneiro",
-     "partido": "PODE",
-     "uf": "PB",
-     "valor": 538144
-    },
-    {
-     "id": 204567,
-     "nome": "Raimundo Costa",
-     "partido": "PSD",
-     "uf": "BA",
-     "valor": 535407
-    },
-    {
      "id": 226837,
      "nome": "Saulo Pedroso",
      "partido": "PSD",
      "uf": "SP",
-     "valor": 535354
+     "valor": 535790
     }
    ],
    "url": "https://www.camara.leg.br/transparencia/gastos-parlamentares"
@@ -1696,19 +1696,19 @@
      },
      {
       "nome": "PL",
-      "valor": 4997013
+      "valor": 4997012
      },
      {
       "nome": "PT",
       "valor": 4062206
      },
      {
-      "nome": "PP",
-      "valor": 2866702
-     },
-     {
       "nome": "MDB",
       "valor": 2634891
+     },
+     {
+      "nome": "PP",
+      "valor": 2485981
      },
      {
       "nome": "REPUBLICANOS",
