@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-11T23:27:41.605Z",
+ "geradoEm": "2026-12-12T14:46:47.203Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-11T23:27:51.551Z",
-   "duracaoMs": 9945
+   "coletadoEm": "2026-12-12T14:48:02.618Z",
+   "duracaoMs": 75413
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-11T23:27:56.421Z",
-   "duracaoMs": 4870
+   "coletadoEm": "2026-12-12T14:48:06.807Z",
+   "duracaoMs": 4189
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-11T23:28:33.073Z",
-   "duracaoMs": 36652
+   "coletadoEm": "2026-12-12T14:48:31.898Z",
+   "duracaoMs": 25091
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-11T23:28:33.479Z",
-   "duracaoMs": 405
+   "coletadoEm": "2026-12-12T14:48:32.116Z",
+   "duracaoMs": 218
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-11T23:29:21.026Z",
-   "duracaoMs": 47547
+   "coletadoEm": "2026-12-12T14:49:48.175Z",
+   "duracaoMs": 76059
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-11T23:27:41.605Z"
+   "verificadoEm": "2026-12-12T14:46:47.203Z"
   }
  },
  "dados": {
@@ -1114,7 +1114,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-11",
+     "data": "2026-12-12",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
@@ -1137,7 +1137,7 @@
    "deputadosComGasto": 565,
    "mediaPorDeputado": 311351,
    "ultimaDataDocumento": "2026-12-10",
-   "arquivoAtualizadoEm": "Fri, 11 Dec 2026 06:45:45 GMT",
+   "arquivoAtualizadoEm": "Sat, 12 Dec 2026 06:39:15 GMT",
    "porMes": [
     {
      "mes": 1,
@@ -1600,35 +1600,35 @@
    "url": "https://www12.senado.leg.br/transparencia",
    "ceaps": {
     "ano": 2026,
-    "total": 30357433,
-    "lancamentos": 18227,
+    "total": 30906846,
+    "lancamentos": 18491,
     "senadoresComGasto": 91,
-    "mediaPorSenador": 333598,
-    "ultimaDataDocumento": "2026-12-08",
+    "mediaPorSenador": 339636,
+    "ultimaDataDocumento": "2026-12-11",
     "porMes": [
      {
       "mes": 1,
-      "valor": 2643742
+      "valor": 2645571
      },
      {
       "mes": 2,
-      "valor": 2939558
+      "valor": 2941291
      },
      {
       "mes": 3,
-      "valor": 3704766
+      "valor": 3706685
      },
      {
       "mes": 4,
-      "valor": 3100940
+      "valor": 3106461
      },
      {
       "mes": 5,
-      "valor": 2972135
+      "valor": 2974637
      },
      {
       "mes": 6,
-      "valor": 2805113
+      "valor": 2807250
      },
      {
       "mes": 7,
@@ -1640,49 +1640,49 @@
      },
      {
       "mes": 9,
-      "valor": 1965733
+      "valor": 1980663
      },
      {
       "mes": 10,
-      "valor": 2910438
+      "valor": 2976835
      },
      {
       "mes": 11,
-      "valor": 1777228
+      "valor": 2105852
      },
      {
       "mes": 12,
-      "valor": 301317
+      "valor": 425136
      }
     ],
     "porTipo": [
      {
       "nome": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-      "valor": 8020337
+      "valor": 8137357
      },
      {
       "nome": "Passagens aéreas, aquáticas e terrestres nacionais",
-      "valor": 6123129
+      "valor": 6159178
      },
      {
       "nome": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-      "valor": 5753441
+      "valor": 5859323
      },
      {
       "nome": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-      "valor": 4858846
+      "valor": 4993190
      },
      {
       "nome": "Divulgação da atividade parlamentar",
-      "valor": 4239303
+      "valor": 4374903
      },
      {
       "nome": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-      "valor": 1174070
+      "valor": 1187752
      },
      {
       "nome": "Não informado",
-      "valor": 187330
+      "valor": 194167
      },
      {
       "nome": "Serviços de Segurança Privada",
@@ -1692,31 +1692,31 @@
     "porPartido": [
      {
       "nome": "PSD",
-      "valor": 5121826
+      "valor": 5195300
      },
      {
       "nome": "PL",
-      "valor": 4997012
+      "valor": 5090600
      },
      {
       "nome": "PT",
-      "valor": 4062206
+      "valor": 4153104
      },
      {
       "nome": "MDB",
-      "valor": 2634891
+      "valor": 2696691
      },
      {
       "nome": "PP",
-      "valor": 2485981
+      "valor": 2558914
      },
      {
       "nome": "REPUBLICANOS",
-      "valor": 2035119
+      "valor": 2039760
      },
      {
       "nome": "PSB",
-      "valor": 1839773
+      "valor": 1967773
      },
      {
       "nome": "PODE",
@@ -1724,7 +1724,7 @@
      },
      {
       "nome": "UNIÃO",
-      "valor": 923443
+      "valor": 925090
      },
      {
       "nome": "AVANTE",
@@ -1732,11 +1732,11 @@
      },
      {
       "nome": "PSDB",
-      "valor": 295665
+      "valor": 306731
      },
      {
       "nome": "S/Partido",
-      "valor": 185205
+      "valor": 191205
      },
      {
       "nome": "NOVO",
@@ -1749,28 +1749,35 @@
       "nome": "OMAR AZIZ",
       "partido": "PSD",
       "uf": "AM",
-      "valor": 578498
+      "valor": 587212
      },
      {
       "id": 4811,
       "nome": "LAÉRCIO OLIVEIRA",
       "partido": "PP",
       "uf": "SE",
-      "valor": 569083
+      "valor": 582510
      },
      {
       "id": 4639,
       "nome": "BETO FARO",
       "partido": "PT",
       "uf": "PA",
-      "valor": 567572
+      "valor": 570463
+     },
+     {
+      "id": 5352,
+      "nome": "ROGÉRIO CARVALHO",
+      "partido": "PT",
+      "uf": "SE",
+      "valor": 551158
      },
      {
       "id": 5985,
       "nome": "NELSINHO TRAD",
       "partido": "",
       "uf": "",
-      "valor": 543656
+      "valor": 548656
      },
      {
       "id": 5012,
@@ -1780,11 +1787,25 @@
       "valor": 540412
      },
      {
-      "id": 5352,
-      "nome": "ROGÉRIO CARVALHO",
+      "id": 825,
+      "nome": "PAULO PAIM",
       "partido": "PT",
-      "uf": "SE",
-      "valor": 535516
+      "uf": "RS",
+      "valor": 539832
+     },
+     {
+      "id": 5988,
+      "nome": "SORAYA THRONICKE",
+      "partido": "PSB",
+      "uf": "MS",
+      "valor": 529807
+     },
+     {
+      "id": 5926,
+      "nome": "LUCAS BARRETO",
+      "partido": "PSD",
+      "uf": "AP",
+      "valor": 525901
      },
      {
       "id": 5008,
@@ -1794,6 +1815,13 @@
       "valor": 522918
      },
      {
+      "id": 6341,
+      "nome": "HAMILTON MOURÃO",
+      "partido": "REPUBLICANOS",
+      "uf": "RS",
+      "valor": 521404
+     },
+     {
       "id": 5959,
       "nome": "STYVENSON VALENTIM",
       "partido": "PODE",
@@ -1801,18 +1829,11 @@
       "valor": 519532
      },
      {
-      "id": 825,
-      "nome": "PAULO PAIM",
-      "partido": "PT",
-      "uf": "RS",
-      "valor": 519157
-     },
-     {
-      "id": 6341,
-      "nome": "HAMILTON MOURÃO",
-      "partido": "REPUBLICANOS",
-      "uf": "RS",
-      "valor": 517085
+      "id": 6340,
+      "nome": "JAIME BAGATTOLI",
+      "partido": "PL",
+      "uf": "RO",
+      "valor": 515096
      },
      {
       "id": 5982,
@@ -1829,18 +1850,18 @@
       "valor": 508215
      },
      {
-      "id": 5988,
-      "nome": "SORAYA THRONICKE",
-      "partido": "PSB",
-      "uf": "MS",
-      "valor": 507618
-     },
-     {
       "id": 5917,
       "nome": "FERNANDO DUEIRE",
       "partido": "PSD",
       "uf": "PE",
       "valor": 503539
+     },
+     {
+      "id": 6331,
+      "nome": "SERGIO MORO",
+      "partido": "PL",
+      "uf": "PR",
+      "valor": 499091
      },
      {
       "id": 1173,
@@ -1862,27 +1883,6 @@
       "partido": "UNIÃO",
       "uf": "MT",
       "valor": 486248
-     },
-     {
-      "id": 6340,
-      "nome": "JAIME BAGATTOLI",
-      "partido": "PL",
-      "uf": "RO",
-      "valor": 485254
-     },
-     {
-      "id": 6331,
-      "nome": "SERGIO MORO",
-      "partido": "PL",
-      "uf": "PR",
-      "valor": 483091
-     },
-     {
-      "id": 6008,
-      "nome": "GIORDANO",
-      "partido": "PODE",
-      "uf": "SP",
-      "valor": 481973
      }
     ]
    },
@@ -1896,15 +1896,15 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6694,
+    "ativos": 6697,
     "porVinculo": {
-     "EFETIVO": 2358,
-     "COMISSIONADO": 4198,
+     "EFETIVO": 2359,
+     "COMISSIONADO": 4200,
      "PARLAMENTAR": 83,
      "REQUISITADO": 55
     }
    },
-   "terceirizados": 3161,
+   "terceirizados": 3160,
    "moradia": {
     "imovelFuncional": 63,
     "auxilioMoradia": 2,
