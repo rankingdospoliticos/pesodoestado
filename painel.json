@@ -1,41 +1,40 @@
 {
- "geradoEm": "2026-12-14T14:01:37.907Z",
+ "geradoEm": "2026-12-15T12:00:01.275Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
-   "status": "erro",
-   "erro": "HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2022",
-   "tentadoEm": "2026-12-14T14:01:37.907Z",
-   "coletadoEm": "2026-12-13T21:32:39.619Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-15T12:00:32.181Z",
+   "duracaoMs": 30905
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-14T14:01:50.007Z",
-   "duracaoMs": 4603
+   "coletadoEm": "2026-12-15T12:00:36.114Z",
+   "duracaoMs": 3933
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-14T14:01:59.846Z",
-   "duracaoMs": 9839
+   "coletadoEm": "2026-12-15T12:01:04.214Z",
+   "duracaoMs": 28100
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-14T14:02:00.120Z",
-   "duracaoMs": 274
+   "coletadoEm": "2026-12-15T12:01:04.381Z",
+   "duracaoMs": 167
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-14T14:02:00.429Z",
-   "duracaoMs": 309
+   "coletadoEm": "2026-12-15T12:01:05.354Z",
+   "duracaoMs": 973
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-14T14:01:37.907Z"
+   "verificadoEm": "2026-12-15T12:00:01.275Z"
   }
  },
  "dados": {
@@ -131,7 +130,7 @@
      },
      {
       "data": "2024-08-01",
-      "valor": 77.36
+      "valor": 77.35
      },
      {
       "data": "2024-09-01",
@@ -139,11 +138,11 @@
      },
      {
       "data": "2024-10-01",
-      "valor": 77.38
+      "valor": 77.39
      },
      {
       "data": "2024-11-01",
-      "valor": 77.5
+      "valor": 77.51
      },
      {
       "data": "2024-12-01",
@@ -151,96 +150,96 @@
      },
      {
       "data": "2025-01-01",
-      "valor": 75.48
+      "valor": 75.43
      },
      {
       "data": "2025-02-01",
-      "valor": 75.78
+      "valor": 75.68
      },
      {
       "data": "2025-03-01",
-      "valor": 75.55
+      "valor": 75.4
      },
      {
       "data": "2025-04-01",
-      "valor": 75.62
+      "valor": 75.46
      },
      {
       "data": "2025-05-01",
-      "valor": 75.75
+      "valor": 75.57
      },
      {
       "data": "2025-06-01",
-      "valor": 76.3
+      "valor": 76.11
      },
      {
       "data": "2025-07-01",
-      "valor": 77.17
+      "valor": 76.94
      },
      {
       "data": "2025-08-01",
-      "valor": 77.31
+      "valor": 77.03
      },
      {
       "data": "2025-09-01",
-      "valor": 77.84
+      "valor": 77.49
      },
      {
       "data": "2025-10-01",
-      "valor": 78.29
+      "valor": 77.89
      },
      {
       "data": "2025-11-01",
-      "valor": 78.95
+      "valor": 78.5
      },
      {
       "data": "2025-12-01",
-      "valor": 78.64
+      "valor": 78.16
      },
      {
       "data": "2026-01-01",
-      "valor": 78.69
+      "valor": 78.2
      },
      {
       "data": "2026-02-01",
-      "valor": 79.12
+      "valor": 78.62
      },
      {
       "data": "2026-03-01",
-      "valor": 79.88
+      "valor": 79.36
      },
      {
       "data": "2026-04-01",
-      "valor": 80.1
+      "valor": 79.56
      },
      {
       "data": "2026-05-01",
-      "valor": 81.04
+      "valor": 80.49
      },
      {
       "data": "2026-06-01",
-      "valor": 81.95
+      "valor": 81.38
      },
      {
       "data": "2026-07-01",
-      "valor": 82.55
+      "valor": 81.97
      },
      {
       "data": "2026-08-01",
-      "valor": 82.93
+      "valor": 82.39
      },
      {
       "data": "2026-09-01",
-      "valor": 82.95
+      "valor": 82.46
      },
      {
       "data": "2026-10-01",
-      "valor": 83.7
+      "valor": 83.28
      }
     ],
     "ultimo": {
      "data": "2026-10-01",
-     "valor": 83.7
+     "valor": 83.28
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=13762"
    },
@@ -357,7 +356,7 @@
      },
      {
       "data": "2024-11-01",
-      "valor": 60.99
+      "valor": 61
      },
      {
       "data": "2024-12-01",
@@ -365,96 +364,96 @@
      },
      {
       "data": "2025-01-01",
-      "valor": 60.96
+      "valor": 60.93
      },
      {
       "data": "2025-02-01",
-      "valor": 61.13
+      "valor": 61.05
      },
      {
       "data": "2025-03-01",
-      "valor": 61.3
+      "valor": 61.18
      },
      {
       "data": "2025-04-01",
-      "valor": 61.25
+      "valor": 61.12
      },
      {
       "data": "2025-05-01",
-      "valor": 61.71
+      "valor": 61.57
      },
      {
       "data": "2025-06-01",
-      "valor": 62.6
+      "valor": 62.44
      },
      {
       "data": "2025-07-01",
-      "valor": 63.41
+      "valor": 63.22
      },
      {
       "data": "2025-08-01",
-      "valor": 64.05
+      "valor": 63.81
      },
      {
       "data": "2025-09-01",
-      "valor": 64.57
+      "valor": 64.28
      },
      {
       "data": "2025-10-01",
-      "valor": 64.69
+      "valor": 64.35
      },
      {
       "data": "2025-11-01",
-      "valor": 65.18
+      "valor": 64.81
      },
      {
       "data": "2025-12-01",
-      "valor": 65.24
+      "valor": 64.84
      },
      {
       "data": "2026-01-01",
-      "valor": 64.94
+      "valor": 64.53
      },
      {
       "data": "2026-02-01",
-      "valor": 65.46
+      "valor": 65.04
      },
      {
       "data": "2026-03-01",
-      "valor": 66.67
+      "valor": 66.24
      },
      {
       "data": "2026-04-01",
-      "valor": 67.13
+      "valor": 66.68
      },
      {
       "data": "2026-05-01",
-      "valor": 67.89
+      "valor": 67.42
      },
      {
       "data": "2026-06-01",
-      "valor": 68.49
+      "valor": 68.01
      },
      {
       "data": "2026-07-01",
-      "valor": 69.11
+      "valor": 68.63
      },
      {
       "data": "2026-08-01",
-      "valor": 69.32
+      "valor": 68.87
      },
      {
       "data": "2026-09-01",
-      "valor": 70
+      "valor": 69.59
      },
      {
       "data": "2026-10-01",
-      "valor": 69.7
+      "valor": 69.34
      }
     ],
     "ultimo": {
      "data": "2026-10-01",
-     "valor": 69.7
+     "valor": 69.34
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=4513"
    },
@@ -557,7 +556,7 @@
      },
      {
       "data": "2024-10-01",
-      "valor": 1.91
+      "valor": 1.92
      },
      {
       "data": "2024-11-01",
@@ -569,7 +568,7 @@
      },
      {
       "data": "2025-01-01",
-      "valor": 0.39
+      "valor": 0.38
      },
      {
       "data": "2025-02-01",
@@ -601,7 +600,7 @@
      },
      {
       "data": "2025-09-01",
-      "valor": 0.27
+      "valor": 0.26
      },
      {
       "data": "2025-10-01",
@@ -625,19 +624,19 @@
      },
      {
       "data": "2026-03-01",
-      "valor": 1.06
+      "valor": 1.05
      },
      {
       "data": "2026-04-01",
-      "valor": 0.97
+      "valor": 0.96
      },
      {
       "data": "2026-05-01",
-      "valor": 1.14
+      "valor": 1.13
      },
      {
       "data": "2026-06-01",
-      "valor": 1.19
+      "valor": 1.18
      },
      {
       "data": "2026-07-01",
@@ -645,7 +644,7 @@
      },
      {
       "data": "2026-08-01",
-      "valor": 0.62
+      "valor": 0.61
      },
      {
       "data": "2026-09-01",
@@ -783,96 +782,96 @@
      },
      {
       "data": "2025-01-01",
-      "valor": 8.08
+      "valor": 8.07
      },
      {
       "data": "2025-02-01",
-      "valor": 7.87
+      "valor": 7.86
      },
      {
       "data": "2025-03-01",
-      "valor": 7.88
+      "valor": 7.86
      },
      {
       "data": "2025-04-01",
-      "valor": 7.7
+      "valor": 7.68
      },
      {
       "data": "2025-05-01",
-      "valor": 7.54
+      "valor": 7.52
      },
      {
       "data": "2025-06-01",
-      "valor": 7.27
+      "valor": 7.25
      },
      {
       "data": "2025-07-01",
-      "valor": 7.82
+      "valor": 7.8
      },
      {
       "data": "2025-08-01",
-      "valor": 7.79
+      "valor": 7.76
      },
      {
       "data": "2025-09-01",
-      "valor": 8.13
+      "valor": 8.09
      },
      {
       "data": "2025-10-01",
-      "valor": 8.14
+      "valor": 8.1
      },
      {
       "data": "2025-11-01",
-      "valor": 8.12
+      "valor": 8.07
      },
      {
       "data": "2025-12-01",
-      "valor": 8.34
+      "valor": 8.29
      },
      {
       "data": "2026-01-01",
-      "valor": 8.48
+      "valor": 8.43
      },
      {
       "data": "2026-02-01",
-      "valor": 8.47
+      "valor": 8.42
      },
      {
       "data": "2026-03-01",
-      "valor": 9.39
+      "valor": 9.33
      },
      {
       "data": "2026-04-01",
-      "valor": 9.37
+      "valor": 9.31
      },
      {
       "data": "2026-05-01",
-      "valor": 9.61
+      "valor": 9.55
      },
      {
       "data": "2026-06-01",
-      "valor": 9.99
+      "valor": 9.92
      },
      {
       "data": "2026-07-01",
-      "valor": 9.35
+      "valor": 9.28
      },
      {
       "data": "2026-08-01",
-      "valor": 9.48
+      "valor": 9.42
      },
      {
       "data": "2026-09-01",
-      "valor": 9.52
+      "valor": 9.46
      },
      {
       "data": "2026-10-01",
-      "valor": 9.43
+      "valor": 9.38
      }
     ],
     "ultimo": {
      "data": "2026-10-01",
-     "valor": 9.43
+     "valor": 9.38
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=5727"
    },
@@ -1001,92 +1000,92 @@
      },
      {
       "data": "2025-02-01",
-      "valor": 7.74
+      "valor": 7.73
      },
      {
       "data": "2025-03-01",
-      "valor": 7.77
+      "valor": 7.75
      },
      {
       "data": "2025-04-01",
-      "valor": 7.65
+      "valor": 7.63
      },
      {
       "data": "2025-05-01",
-      "valor": 7.74
+      "valor": 7.72
      },
      {
       "data": "2025-06-01",
-      "valor": 7.41
+      "valor": 7.4
      },
      {
       "data": "2025-07-01",
-      "valor": 7.6
+      "valor": 7.58
      },
      {
       "data": "2025-08-01",
-      "valor": 7.61
+      "valor": 7.58
      },
      {
       "data": "2025-09-01",
-      "valor": 7.86
+      "valor": 7.83
      },
      {
       "data": "2025-10-01",
-      "valor": 7.84
+      "valor": 7.8
      },
      {
       "data": "2025-11-01",
-      "valor": 7.76
+      "valor": 7.72
      },
      {
       "data": "2025-12-01",
-      "valor": 7.91
+      "valor": 7.86
      },
      {
       "data": "2026-01-01",
-      "valor": 8.05
+      "valor": 8
      },
      {
       "data": "2026-02-01",
-      "valor": 8.06
+      "valor": 8.01
      },
      {
       "data": "2026-03-01",
-      "valor": 8.33
+      "valor": 8.28
      },
      {
       "data": "2026-04-01",
-      "valor": 8.4
+      "valor": 8.35
      },
      {
       "data": "2026-05-01",
-      "valor": 8.48
+      "valor": 8.42
      },
      {
       "data": "2026-06-01",
-      "valor": 8.8
+      "valor": 8.74
      },
      {
       "data": "2026-07-01",
-      "valor": 8.68
+      "valor": 8.62
      },
      {
       "data": "2026-08-01",
-      "valor": 8.87
+      "valor": 8.81
      },
      {
       "data": "2026-09-01",
-      "valor": 8.99
+      "valor": 8.94
      },
      {
       "data": "2026-10-01",
-      "valor": 9.03
+      "valor": 8.99
      }
     ],
     "ultimo": {
      "data": "2026-10-01",
-     "valor": 9.03
+     "valor": 8.99
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=5760"
    },
@@ -1105,8 +1104,8 @@
     "nome": "PIB acumulado em 12 meses",
     "unidade": "R$ milhões",
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 13462356.1
+     "data": "2026-11-01",
+     "valor": 13609695
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=4382"
    },
@@ -1115,7 +1114,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-13",
+     "data": "2026-12-15",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
@@ -1897,18 +1896,18 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6697,
+    "ativos": 6693,
     "porVinculo": {
-     "EFETIVO": 2359,
-     "COMISSIONADO": 4200,
+     "EFETIVO": 2360,
+     "COMISSIONADO": 4195,
      "PARLAMENTAR": 83,
      "REQUISITADO": 55
     }
    },
-   "terceirizados": 3160,
+   "terceirizados": 3159,
    "moradia": {
     "imovelFuncional": 63,
-    "auxilioMoradia": 2,
+    "auxilioMoradia": 3,
     "senadores": 85
    }
   },
