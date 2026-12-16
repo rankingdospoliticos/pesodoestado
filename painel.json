@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-15T12:00:01.275Z",
+ "geradoEm": "2026-12-16T05:56:06.849Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-15T12:00:32.181Z",
-   "duracaoMs": 30905
+   "coletadoEm": "2026-12-16T05:56:16.733Z",
+   "duracaoMs": 9883
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-15T12:00:36.114Z",
-   "duracaoMs": 3933
+   "coletadoEm": "2026-12-16T05:56:21.151Z",
+   "duracaoMs": 4418
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-15T12:01:04.214Z",
-   "duracaoMs": 28100
+   "coletadoEm": "2026-12-16T05:56:35.542Z",
+   "duracaoMs": 14391
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-15T12:01:04.381Z",
-   "duracaoMs": 167
+   "coletadoEm": "2026-12-16T05:56:35.844Z",
+   "duracaoMs": 302
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-15T12:01:05.354Z",
-   "duracaoMs": 973
+   "coletadoEm": "2026-12-16T05:56:36.167Z",
+   "duracaoMs": 323
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-15T12:00:01.275Z"
+   "verificadoEm": "2026-12-16T05:56:06.849Z"
   }
  },
  "dados": {
@@ -1114,7 +1114,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-15",
+     "data": "2026-12-16",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
@@ -1896,11 +1896,11 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6693,
+    "ativos": 6695,
     "porVinculo": {
      "EFETIVO": 2360,
-     "COMISSIONADO": 4195,
-     "PARLAMENTAR": 83,
+     "COMISSIONADO": 4196,
+     "PARLAMENTAR": 84,
      "REQUISITADO": 55
     }
    },
