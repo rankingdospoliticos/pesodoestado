@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-17T00:03:15.828Z",
+ "geradoEm": "2026-12-17T05:50:09.765Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-17T00:03:28.296Z",
-   "duracaoMs": 12466
+   "coletadoEm": "2026-12-17T05:50:21.614Z",
+   "duracaoMs": 11848
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-17T00:03:45.394Z",
-   "duracaoMs": 17097
+   "coletadoEm": "2026-12-17T05:50:26.106Z",
+   "duracaoMs": 4491
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-17T00:03:57.751Z",
-   "duracaoMs": 12357
+   "coletadoEm": "2026-12-17T05:50:41.006Z",
+   "duracaoMs": 14900
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-17T00:03:58.506Z",
-   "duracaoMs": 755
+   "coletadoEm": "2026-12-17T05:50:41.325Z",
+   "duracaoMs": 319
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-17T00:03:58.890Z",
-   "duracaoMs": 384
+   "coletadoEm": "2026-12-17T05:50:41.438Z",
+   "duracaoMs": 113
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-17T00:03:15.828Z"
+   "verificadoEm": "2026-12-17T05:50:09.765Z"
   }
  },
  "dados": {
@@ -1896,15 +1896,15 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6695,
+    "ativos": 6698,
     "porVinculo": {
      "EFETIVO": 2360,
-     "COMISSIONADO": 4196,
+     "COMISSIONADO": 4199,
      "PARLAMENTAR": 84,
      "REQUISITADO": 55
     }
    },
-   "terceirizados": 3159,
+   "terceirizados": 3158,
    "moradia": {
     "imovelFuncional": 63,
     "auxilioMoradia": 3,
