@@ -1,40 +1,43 @@
 {
- "geradoEm": "2026-12-18T09:34:08.847Z",
+ "geradoEm": "2026-12-18T17:42:50.542Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-18T09:34:21.841Z",
-   "duracaoMs": 12993
+   "coletadoEm": "2026-12-18T17:43:03.050Z",
+   "duracaoMs": 12507
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
-   "status": "ok",
-   "coletadoEm": "2026-12-18T09:34:27.052Z",
-   "duracaoMs": 5211
+   "status": "erro",
+   "erro": "fetch failed",
+   "tentadoEm": "2026-12-18T17:42:50.542Z",
+   "coletadoEm": "2026-12-18T09:34:27.052Z"
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
-   "status": "ok",
-   "coletadoEm": "2026-12-18T09:34:45.855Z",
-   "duracaoMs": 18802
+   "status": "erro",
+   "erro": "fetch failed",
+   "tentadoEm": "2026-12-18T17:42:50.542Z",
+   "coletadoEm": "2026-12-18T09:34:45.855Z"
   },
   "ibge": {
    "nome": "IBGE (população)",
-   "status": "ok",
-   "coletadoEm": "2026-12-18T09:34:47.459Z",
-   "duracaoMs": 1604
+   "status": "erro",
+   "erro": "HTTP 403 em https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N1%5Ball%5D",
+   "tentadoEm": "2026-12-18T17:42:50.542Z",
+   "coletadoEm": "2026-12-18T09:34:47.459Z"
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-18T09:34:47.818Z",
-   "duracaoMs": 359
+   "coletadoEm": "2026-12-18T17:45:02.104Z",
+   "duracaoMs": 298
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-18T09:34:08.847Z"
+   "verificadoEm": "2026-12-18T17:42:50.542Z"
   }
  },
  "dados": {
