@@ -1,43 +1,40 @@
 {
- "geradoEm": "2026-12-18T17:42:50.542Z",
+ "geradoEm": "2026-12-18T21:58:06.020Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-18T17:43:03.050Z",
-   "duracaoMs": 12507
+   "coletadoEm": "2026-12-18T21:58:18.210Z",
+   "duracaoMs": 12189
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
-   "status": "erro",
-   "erro": "fetch failed",
-   "tentadoEm": "2026-12-18T17:42:50.542Z",
-   "coletadoEm": "2026-12-18T09:34:27.052Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-18T21:58:23.000Z",
+   "duracaoMs": 4790
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
-   "status": "erro",
-   "erro": "fetch failed",
-   "tentadoEm": "2026-12-18T17:42:50.542Z",
-   "coletadoEm": "2026-12-18T09:34:45.855Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-18T21:58:35.473Z",
+   "duracaoMs": 12473
   },
   "ibge": {
    "nome": "IBGE (população)",
-   "status": "erro",
-   "erro": "HTTP 403 em https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N1%5Ball%5D",
-   "tentadoEm": "2026-12-18T17:42:50.542Z",
-   "coletadoEm": "2026-12-18T09:34:47.459Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-18T21:58:36.078Z",
+   "duracaoMs": 605
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-18T17:45:02.104Z",
-   "duracaoMs": 298
+   "coletadoEm": "2026-12-18T22:00:01.681Z",
+   "duracaoMs": 85603
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-18T17:42:50.542Z"
+   "verificadoEm": "2026-12-18T21:58:06.020Z"
   }
  },
  "dados": {
@@ -1603,10 +1600,10 @@
    "url": "https://www12.senado.leg.br/transparencia",
    "ceaps": {
     "ano": 2026,
-    "total": 31778109,
-    "lancamentos": 18839,
+    "total": 31912106,
+    "lancamentos": 19015,
     "senadoresComGasto": 91,
-    "mediaPorSenador": 349210,
+    "mediaPorSenador": 350682,
     "ultimaDataDocumento": "2026-12-17",
     "porMes": [
      {
@@ -1623,15 +1620,15 @@
      },
      {
       "mes": 4,
-      "valor": 3107958
+      "valor": 3097286
      },
      {
       "mes": 5,
-      "valor": 2984147
+      "valor": 2980738
      },
      {
       "mes": 6,
-      "valor": 2826507
+      "valor": 2807904
      },
      {
       "mes": 7,
@@ -1647,11 +1644,11 @@
      },
      {
       "mes": 10,
-      "valor": 3011262
+      "valor": 2986231
      },
      {
       "mes": 11,
-      "valor": 2419983
+      "valor": 2611695
      },
      {
       "mes": 12,
@@ -1665,11 +1662,11 @@
      },
      {
       "nome": "Passagens aéreas, aquáticas e terrestres nacionais",
-      "valor": 6227685
+      "valor": 6337528
      },
      {
       "nome": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-      "valor": 6091285
+      "valor": 6115438
      },
      {
       "nome": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
@@ -1695,39 +1692,39 @@
     "porPartido": [
      {
       "nome": "PSD",
-      "valor": 5561808
+      "valor": 5566988
      },
      {
       "nome": "PL",
-      "valor": 5224889
+      "valor": 5246723
      },
      {
       "nome": "PT",
-      "valor": 4182983
+      "valor": 4198031
      },
      {
       "nome": "MDB",
-      "valor": 2801922
+      "valor": 2852233
      },
      {
       "nome": "PP",
-      "valor": 2610927
+      "valor": 2635821
      },
      {
       "nome": "REPUBLICANOS",
-      "valor": 2090464
+      "valor": 2095483
      },
      {
       "nome": "PSB",
-      "valor": 1968707
+      "valor": 1959439
      },
      {
       "nome": "PODE",
-      "valor": 1472428
+      "valor": 1474970
      },
      {
       "nome": "UNIÃO",
-      "valor": 927470
+      "valor": 938213
      },
      {
       "nome": "AVANTE",
@@ -1739,7 +1736,7 @@
      },
      {
       "nome": "S/Partido",
-      "valor": 191205
+      "valor": 193718
      },
      {
       "nome": "NOVO",
@@ -1748,18 +1745,18 @@
     ],
     "maioresGastos": [
      {
+      "id": 4811,
+      "nome": "LAÉRCIO OLIVEIRA",
+      "partido": "PP",
+      "uf": "SE",
+      "valor": 593717
+     },
+     {
       "id": 5525,
       "nome": "OMAR AZIZ",
       "partido": "PSD",
       "uf": "AM",
       "valor": 592424
-     },
-     {
-      "id": 4811,
-      "nome": "LAÉRCIO OLIVEIRA",
-      "partido": "PP",
-      "uf": "SE",
-      "valor": 582693
      },
      {
       "id": 4639,
@@ -1769,18 +1766,18 @@
       "valor": 570463
      },
      {
+      "id": 5352,
+      "nome": "ROGÉRIO CARVALHO",
+      "partido": "PT",
+      "uf": "SE",
+      "valor": 565877
+     },
+     {
       "id": 825,
       "nome": "PAULO PAIM",
       "partido": "PT",
       "uf": "RS",
       "valor": 554202
-     },
-     {
-      "id": 5352,
-      "nome": "ROGÉRIO CARVALHO",
-      "partido": "PT",
-      "uf": "SE",
-      "valor": 551158
      },
      {
       "id": 5985,
@@ -1794,7 +1791,7 @@
       "nome": "HAMILTON MOURÃO",
       "partido": "REPUBLICANOS",
       "uf": "RS",
-      "valor": 545746
+      "valor": 546677
      },
      {
       "id": 5012,
@@ -1808,7 +1805,7 @@
       "nome": "FERNANDO DUEIRE",
       "partido": "PSD",
       "uf": "PE",
-      "valor": 537170
+      "valor": 539921
      },
      {
       "id": 5988,
@@ -1816,6 +1813,13 @@
       "partido": "PSB",
       "uf": "MS",
       "valor": 530741
+     },
+     {
+      "id": 5385,
+      "nome": "IRAJÁ",
+      "partido": "PSD",
+      "uf": "TO",
+      "valor": 530188
      },
      {
       "id": 5008,
@@ -1846,11 +1850,11 @@
       "valor": 525901
      },
      {
-      "id": 5385,
-      "nome": "IRAJÁ",
-      "partido": "PSD",
-      "uf": "TO",
-      "valor": 525623
+      "id": 5959,
+      "nome": "STYVENSON VALENTIM",
+      "partido": "PODE",
+      "uf": "RN",
+      "valor": 522074
      },
      {
       "id": 1173,
@@ -1860,32 +1864,25 @@
       "valor": 520434
      },
      {
-      "id": 5959,
-      "nome": "STYVENSON VALENTIM",
-      "partido": "PODE",
-      "uf": "RN",
-      "valor": 519532
-     },
-     {
       "id": 5718,
       "nome": "ELIZIANE GAMA",
       "partido": "PSD",
       "uf": "MA",
-      "valor": 516228
+      "valor": 519980
      },
      {
       "id": 6340,
       "nome": "JAIME BAGATTOLI",
       "partido": "PL",
       "uf": "RO",
-      "valor": 515096
+      "valor": 517104
      },
      {
       "id": 5982,
       "nome": "ALESSANDRO VIEIRA",
       "partido": "MDB",
       "uf": "SE",
-      "valor": 513197
+      "valor": 516964
      }
     ]
    },
