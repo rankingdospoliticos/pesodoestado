@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-19T17:02:41.999Z",
+ "geradoEm": "2026-12-19T21:16:25.983Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-19T17:02:53.683Z",
-   "duracaoMs": 11682
+   "coletadoEm": "2026-12-19T21:16:34.142Z",
+   "duracaoMs": 8157
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-19T17:02:58.119Z",
-   "duracaoMs": 4436
+   "coletadoEm": "2026-12-19T21:16:38.731Z",
+   "duracaoMs": 4589
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-19T17:03:10.277Z",
-   "duracaoMs": 12158
+   "coletadoEm": "2026-12-19T21:16:49.381Z",
+   "duracaoMs": 10650
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-19T17:03:10.680Z",
-   "duracaoMs": 403
+   "coletadoEm": "2026-12-19T21:16:49.735Z",
+   "duracaoMs": 354
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-19T17:03:10.872Z",
-   "duracaoMs": 192
+   "coletadoEm": "2026-12-19T21:16:49.906Z",
+   "duracaoMs": 171
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-19T17:02:41.999Z"
+   "verificadoEm": "2026-12-19T21:16:25.983Z"
   }
  },
  "dados": {
