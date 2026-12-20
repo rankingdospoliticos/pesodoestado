@@ -1,43 +1,40 @@
 {
- "geradoEm": "2026-12-20T12:13:51.950Z",
+ "geradoEm": "2026-12-20T17:20:36.865Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-20T12:14:02.055Z",
-   "duracaoMs": 10103
+   "coletadoEm": "2026-12-20T17:20:45.601Z",
+   "duracaoMs": 8735
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
-   "status": "erro",
-   "erro": "fetch failed",
-   "tentadoEm": "2026-12-20T12:13:51.950Z",
-   "coletadoEm": "2026-12-20T04:58:22.207Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-20T17:20:50.221Z",
+   "duracaoMs": 4620
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
-   "status": "erro",
-   "erro": "fetch failed",
-   "tentadoEm": "2026-12-20T12:13:51.950Z",
-   "coletadoEm": "2026-12-20T04:58:34.951Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-20T17:21:05.312Z",
+   "duracaoMs": 15091
   },
   "ibge": {
    "nome": "IBGE (população)",
-   "status": "erro",
-   "erro": "HTTP 403 em https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N1%5Ball%5D",
-   "tentadoEm": "2026-12-20T12:13:51.950Z",
-   "coletadoEm": "2026-12-20T04:58:35.439Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-20T17:21:05.668Z",
+   "duracaoMs": 356
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-20T12:16:00.506Z",
-   "duracaoMs": 208
+   "coletadoEm": "2026-12-20T17:21:05.837Z",
+   "duracaoMs": 169
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-20T12:13:51.950Z"
+   "verificadoEm": "2026-12-20T17:20:36.865Z"
   }
  },
  "dados": {
@@ -1140,7 +1137,7 @@
    "deputadosComGasto": 565,
    "mediaPorDeputado": 325345,
    "ultimaDataDocumento": "2026-12-17",
-   "arquivoAtualizadoEm": "Sat, 19 Dec 2026 06:36:16 GMT",
+   "arquivoAtualizadoEm": "Sun, 20 Dec 2026 06:34:05 GMT",
    "porMes": [
     {
      "mes": 1,
@@ -1907,7 +1904,7 @@
      "REQUISITADO": 55
     }
    },
-   "terceirizados": 3191,
+   "terceirizados": 3237,
    "moradia": {
     "imovelFuncional": 63,
     "auxilioMoradia": 3,
