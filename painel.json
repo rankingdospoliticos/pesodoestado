@@ -1,40 +1,43 @@
 {
- "geradoEm": "2026-12-20T21:35:43.590Z",
+ "geradoEm": "2026-12-21T05:38:20.150Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-20T21:35:55.440Z",
-   "duracaoMs": 11848
+   "coletadoEm": "2026-12-21T05:38:29.864Z",
+   "duracaoMs": 9713
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
-   "status": "ok",
-   "coletadoEm": "2026-12-20T21:36:00.130Z",
-   "duracaoMs": 4690
+   "status": "erro",
+   "erro": "fetch failed",
+   "tentadoEm": "2026-12-21T05:38:20.150Z",
+   "coletadoEm": "2026-12-20T21:36:00.130Z"
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
-   "status": "ok",
-   "coletadoEm": "2026-12-20T21:36:14.841Z",
-   "duracaoMs": 14711
+   "status": "erro",
+   "erro": "fetch failed",
+   "tentadoEm": "2026-12-21T05:38:20.150Z",
+   "coletadoEm": "2026-12-20T21:36:14.841Z"
   },
   "ibge": {
    "nome": "IBGE (população)",
-   "status": "ok",
-   "coletadoEm": "2026-12-20T21:36:15.152Z",
-   "duracaoMs": 310
+   "status": "erro",
+   "erro": "HTTP 403 em https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N1%5Ball%5D",
+   "tentadoEm": "2026-12-21T05:38:20.150Z",
+   "coletadoEm": "2026-12-20T21:36:15.152Z"
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-20T21:36:15.370Z",
-   "duracaoMs": 218
+   "coletadoEm": "2026-12-21T05:40:28.869Z",
+   "duracaoMs": 759
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-20T21:35:43.590Z"
+   "verificadoEm": "2026-12-21T05:38:20.150Z"
   }
  },
  "dados": {
@@ -1114,7 +1117,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-20",
+     "data": "2026-12-21",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
