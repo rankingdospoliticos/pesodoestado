@@ -1,43 +1,40 @@
 {
- "geradoEm": "2026-12-24T10:19:54.095Z",
+ "geradoEm": "2026-12-24T18:43:25.728Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-24T10:20:05.646Z",
-   "duracaoMs": 11550
+   "coletadoEm": "2026-12-24T18:43:35.377Z",
+   "duracaoMs": 9648
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
-   "status": "erro",
-   "erro": "fetch failed",
-   "tentadoEm": "2026-12-24T10:19:54.095Z",
-   "coletadoEm": "2026-12-24T01:27:52.610Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-24T18:43:40.443Z",
+   "duracaoMs": 5066
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
-   "status": "erro",
-   "erro": "fetch failed",
-   "tentadoEm": "2026-12-24T10:19:54.095Z",
-   "coletadoEm": "2026-12-24T01:28:12.586Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-24T18:44:00.625Z",
+   "duracaoMs": 20181
   },
   "ibge": {
    "nome": "IBGE (população)",
-   "status": "erro",
-   "erro": "HTTP 403 em https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N1%5Ball%5D",
-   "tentadoEm": "2026-12-24T10:19:54.095Z",
-   "coletadoEm": "2026-12-24T01:28:13.433Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-24T18:44:01.419Z",
+   "duracaoMs": 794
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-24T10:22:04.672Z",
-   "duracaoMs": 264
+   "coletadoEm": "2026-12-24T18:44:01.786Z",
+   "duracaoMs": 367
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-24T10:19:54.095Z"
+   "verificadoEm": "2026-12-24T18:43:25.728Z"
   }
  },
  "dados": {
@@ -1135,78 +1132,66 @@
   },
   "camara": {
    "ano": 2026,
-   "total": -148820515,
-   "lancamentos": 184525,
-   "deputadosComGasto": 570,
-   "mediaPorDeputado": -261089,
+   "total": -191519163,
+   "lancamentos": 140015,
+   "deputadosComGasto": 565,
+   "mediaPorDeputado": -338972,
    "ultimaDataDocumento": "2026-12-22",
-   "arquivoAtualizadoEm": "Wed, 23 Dec 2026 06:36:12 GMT",
+   "arquivoAtualizadoEm": "Thu, 24 Dec 2026 06:22:43 GMT",
    "porMes": [
     {
      "mes": 1,
-     "valor": -14556271
+     "valor": -17177514
     },
     {
      "mes": 2,
-     "valor": -14315121
+     "valor": -18417318
     },
     {
      "mes": 3,
-     "valor": -15677349
+     "valor": -21063314
     },
     {
      "mes": 4,
-     "valor": -15533169
+     "valor": -20855574
     },
     {
      "mes": 5,
-     "valor": -17775006
+     "valor": -23543179
     },
     {
      "mes": 6,
-     "valor": -8069084
+     "valor": -12842412
     },
     {
      "mes": 7,
-     "valor": -6463740
+     "valor": -11497484
     },
     {
      "mes": 8,
-     "valor": -6217909
+     "valor": -9987334
     },
     {
      "mes": 9,
-     "valor": -6560416
+     "valor": -8563921
     },
     {
      "mes": 10,
-     "valor": -20758454
+     "valor": -22091646
     },
     {
      "mes": 11,
-     "valor": -18067391
+     "valor": -20196055
     },
     {
      "mes": 12,
-     "valor": -4826605
+     "valor": -5283413
     }
    ],
    "porCategoria": [
     {
-     "nome": "PASSAGEM AÉREA - SIGEPA",
-     "valor": 39766373
-    },
-    {
-     "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
-     "valor": 1581653
-    },
-    {
      "nome": "PASSAGEM AÉREA - RPA",
-     "valor": 221293
-    },
-    {
-     "nome": "PASSAGEM AÉREA - MISSÃO OFICIAL",
-     "valor": 150631
+     "valor": 166854
     },
     {
      "nome": "CONSULTORIAS, PESQUISAS E TRABALHOS TÉCNICOS",
@@ -1238,209 +1223,205 @@
     },
     {
      "nome": "PASSAGEM AÉREA - REEMBOLSO",
-     "valor": -839504
+     "valor": -843950
+    },
+    {
+     "nome": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
+     "valor": -1028359
+    },
+    {
+     "nome": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
+     "valor": -1352246
+    },
+    {
+     "nome": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA",
+     "valor": -1415131
     }
    ],
    "porPartido": [
     {
      "nome": "MISSÃO",
-     "valor": 33774
+     "valor": -125332
     },
     {
      "nome": "PRD",
-     "valor": -211735
-    },
-    {
-     "nome": "AVANTE",
-     "valor": -462767
+     "valor": -620120
     },
     {
      "nome": "CIDADANIA",
-     "valor": -611825
+     "valor": -765448
+    },
+    {
+     "nome": "AVANTE",
+     "valor": -941957
     },
     {
      "nome": "NOVO",
-     "valor": -780309
+     "valor": -1107691
     },
     {
      "nome": "REDE",
-     "valor": -906475
+     "valor": -1332178
     },
     {
      "nome": "SOLIDARIEDADE",
-     "valor": -1536268
-    },
-    {
-     "nome": "PSOL",
-     "valor": -2030180
+     "valor": -1913490
     },
     {
      "nome": "PV",
-     "valor": -2132233
+     "valor": -2499829
     },
     {
      "nome": "PDT",
-     "valor": -2504206
+     "valor": -2671477
+    },
+    {
+     "nome": "PSOL",
+     "valor": -3784156
     },
     {
      "nome": "PCdoB",
-     "valor": -2952835
+     "valor": -3874847
     },
     {
      "nome": "PSB",
-     "valor": -4487702
+     "valor": -5883623
     },
     {
      "nome": "PSDB",
-     "valor": -5278830
+     "valor": -6569768
     },
     {
      "nome": "PODE",
-     "valor": -10142153
+     "valor": -12239201
     },
     {
      "nome": "MDB",
-     "valor": -10577636
+     "valor": -13860123
     }
    ],
    "porUF": [
     {
+     "nome": "DF",
+     "valor": -2248175
+    },
+    {
      "nome": "AL",
-     "valor": -1530766
+     "valor": -2354939
     },
     {
      "nome": "AM",
-     "valor": -1691674
+     "valor": -2555751
     },
     {
      "nome": "SE",
-     "valor": -2086642
-    },
-    {
-     "nome": "DF",
-     "valor": -2184947
+     "valor": -2687327
     },
     {
      "nome": "MT",
-     "valor": -2217767
+     "valor": -2901964
     },
     {
      "nome": "AP",
-     "valor": -2238826
-    },
-    {
-     "nome": "RO",
-     "valor": -2779294
+     "valor": -2961198
     },
     {
      "nome": "TO",
-     "valor": -2846217
+     "valor": -3205343
     },
     {
-     "nome": "ES",
-     "valor": -2849923
-    },
-    {
-     "nome": "AC",
-     "valor": -3061389
+     "nome": "RO",
+     "valor": -3298640
     },
     {
      "nome": "RN",
-     "valor": -3073822
+     "valor": -3567341
     },
     {
-     "nome": "RR",
-     "valor": -3109042
+     "nome": "ES",
+     "valor": -3652949
+    },
+    {
+     "nome": "AC",
+     "valor": -3733322
     },
     {
      "nome": "MS",
-     "valor": -3239546
+     "valor": -3755144
+    },
+    {
+     "nome": "RR",
+     "valor": -3887798
     },
     {
      "nome": "PI",
-     "valor": -3271259
-    },
-    {
-     "nome": "PA",
-     "valor": -3289399
-    },
-    {
-     "nome": "SC",
-     "valor": -3929306
-    },
-    {
-     "nome": "MA",
-     "valor": -4196856
+     "valor": -4107042
     },
     {
      "nome": "PB",
-     "valor": -4389048
+     "valor": -5006627
     },
     {
-     "nome": "CE",
-     "valor": -5821801
+     "nome": "SC",
+     "valor": -5493475
+    },
+    {
+     "nome": "PA",
+     "valor": -5610018
+    },
+    {
+     "nome": "MA",
+     "valor": -6405592
     },
     {
      "nome": "GO",
-     "valor": -6702830
+     "valor": -6825556
+    },
+    {
+     "nome": "CE",
+     "valor": -8194071
     },
     {
      "nome": "PE",
-     "valor": -6874432
-    },
-    {
-     "nome": "PR",
-     "valor": -9193689
+     "valor": -9469304
     },
     {
      "nome": "RS",
-     "valor": -9419908
+     "valor": -11694400
     },
     {
-     "nome": "RJ",
-     "valor": -11549077
+     "nome": "PR",
+     "valor": -11755957
     },
     {
      "nome": "BA",
-     "valor": -12336352
+     "valor": -15330518
+    },
+    {
+     "nome": "RJ",
+     "valor": -15668288
     },
     {
      "nome": "MG",
-     "valor": -15454483
+     "valor": -19764357
     },
     {
      "nome": "SP",
-     "valor": -18253524
+     "valor": -24155374
     }
    ],
    "porFornecedor": [
     {
-     "nome": "LATAM Airlines Brasil",
-     "valor": 24361990
-    },
-    {
-     "nome": "Gol Linhas Aéreas",
-     "valor": 8118360
-    },
-    {
-     "nome": "Azul Linhas Aéreas",
-     "valor": 7286023
-    },
-    {
-     "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
-     "valor": 1581653
-    },
-    {
      "nome": "Cia Aérea - TAM",
-     "valor": 119429
+     "valor": 96310
     },
     {
      "nome": "Cia Aérea - AZUL",
-     "valor": 82882
+     "valor": 60864
     },
     {
      "nome": "Cia Aérea - GOL",
-     "valor": 18983
+     "valor": 9681
     },
     {
      "nome": "PISTA FERNÂO DIAS S/A",
@@ -1453,148 +1434,164 @@
     {
      "nome": "AUTOPISTA FERNÂO DIAS S/A",
      "valor": -3
+    },
+    {
+     "nome": "CONCESSIONARIA RODOVIAS DO TIETE S.A.",
+     "valor": -5
+    },
+    {
+     "nome": "ARTILAR COMERCIO DE PAPELARIA E UTILIDADES DO LAR LTDA",
+     "valor": -6
+    },
+    {
+     "nome": "LAUTO PISTA FLUMINENSE",
+     "valor": -7
+    },
+    {
+     "nome": "AUTOPISTA FLUMINENSE S/A",
+     "valor": -7
     }
    ],
    "maioresGastos": [
     {
-     "id": 204495,
-     "nome": "Airton Faleiro",
-     "partido": "PT",
-     "uf": "PA",
-     "valor": 180489
-    },
-    {
-     "id": 178946,
-     "nome": "Soraya Santos",
-     "partido": "PL",
-     "uf": "RJ",
-     "valor": 164549
-    },
-    {
-     "id": 220645,
-     "nome": "Erika Hilton",
-     "partido": "PSOL",
-     "uf": "SP",
-     "valor": 153299
-    },
-    {
-     "id": 74079,
-     "nome": "José Priante",
-     "partido": "MDB",
-     "uf": "PA",
-     "valor": 150959
-    },
-    {
-     "id": 74858,
-     "nome": "Lindbergh Farias",
-     "partido": "PT",
-     "uf": "RJ",
-     "valor": 147783
-    },
-    {
-     "id": 220650,
-     "nome": "Paulo Alexandre Barbosa",
+     "id": 225386,
+     "nome": "Renan Ferreirinha",
      "partido": "PSD",
-     "uf": "SP",
-     "valor": 145879
-    },
-    {
-     "id": 74075,
-     "nome": "Elcione Barbalho",
-     "partido": "MDB",
-     "uf": "PA",
-     "valor": 145697
-    },
-    {
-     "id": 204444,
-     "nome": "Helio Lopes",
-     "partido": "PL",
      "uf": "RJ",
-     "valor": 114460
+     "valor": -3438
     },
     {
-     "id": 204427,
-     "nome": "Fernando Rodolfo",
-     "partido": "PRD",
-     "uf": "PE",
-     "valor": 102896
+     "id": 204553,
+     "nome": "Pastor Sargento Isidório",
+     "partido": "PODE",
+     "uf": "BA",
+     "valor": -6100
     },
     {
-     "id": 178882,
-     "nome": "André Fufuca",
-     "partido": "PP",
+     "id": 73806,
+     "nome": "Roseana Sarney",
+     "partido": "MDB",
      "uf": "MA",
-     "valor": 100462
+     "valor": -10500
     },
     {
-     "id": 220637,
-     "nome": "Marina Silva",
-     "partido": "REDE",
+     "id": 178983,
+     "nome": "Marcio Alvino",
+     "partido": "PL",
      "uf": "SP",
-     "valor": 94603
+     "valor": -20697
     },
     {
-     "id": 160541,
-     "nome": "Arthur Lira",
-     "partido": "PP",
-     "uf": "AL",
-     "valor": 81940
+     "id": 229432,
+     "nome": "Luiz Fernando Vampiro",
+     "partido": "MDB",
+     "uf": "SC",
+     "valor": -28771
+    },
+    {
+     "id": 234253,
+     "nome": "Lucas Abrahao",
+     "partido": "REDE",
+     "uf": "AP",
+     "valor": -31000
     },
     {
      "id": 74295,
      "nome": "Inácio Arruda",
      "partido": "PCdoB",
      "uf": "CE",
-     "valor": 80186
+     "valor": -31796
     },
     {
-     "id": 204533,
-     "nome": "Idilvan Alencar",
-     "partido": "PSB",
-     "uf": "CE",
-     "valor": 69863
+     "id": 143942,
+     "nome": "Caio Vianna",
+     "partido": "PSD",
+     "uf": "RJ",
+     "valor": -41842
     },
     {
-     "id": 73441,
-     "nome": "Celso Russomanno",
+     "id": 234406,
+     "nome": "Elmano Férrer",
+     "partido": "PP",
+     "uf": "PI",
+     "valor": -42262
+    },
+    {
+     "id": 204448,
+     "nome": "Luiz Antonio Corrêa",
+     "partido": "PP",
+     "uf": "RJ",
+     "valor": -42495
+    },
+    {
+     "id": 178882,
+     "nome": "André Fufuca",
+     "partido": "PP",
+     "uf": "MA",
+     "valor": -44676
+    },
+    {
+     "id": 152605,
+     "nome": "Glauber Braga",
+     "partido": "PSOL",
+     "uf": "RJ",
+     "valor": -48490
+    },
+    {
+     "id": 163321,
+     "nome": "Ronaldo Nogueira",
      "partido": "REPUBLICANOS",
+     "uf": "RS",
+     "valor": -51597
+    },
+    {
+     "id": 234388,
+     "nome": "Fabiano Cazeca",
+     "partido": "PRD",
+     "uf": "MG",
+     "valor": -53104
+    },
+    {
+     "id": 227433,
+     "nome": "Douglas Viegas",
+     "partido": "UNIÃO",
      "uf": "SP",
-     "valor": 64611
+     "valor": -53477
     },
     {
      "id": 235620,
      "nome": "Ilacir Bicalho",
      "partido": "REPUBLICANOS",
      "uf": "MG",
-     "valor": 48055
+     "valor": -55189
     },
     {
-     "id": 204425,
-     "nome": "Silvio Costa Filho",
-     "partido": "REPUBLICANOS",
-     "uf": "PE",
-     "valor": 44426
-    },
-    {
-     "id": 74161,
-     "nome": "Reginaldo Lopes",
-     "partido": "PT",
-     "uf": "MG",
-     "valor": 39674
-    },
-    {
-     "id": 220715,
-     "nome": "Amom Mandel",
-     "partido": "REPUBLICANOS",
-     "uf": "AM",
-     "valor": 38215
-    },
-    {
-     "id": 204536,
-     "nome": "Kim Kataguiri",
-     "partido": "MISSÃO",
+     "id": 220650,
+     "nome": "Paulo Alexandre Barbosa",
+     "partido": "PSD",
      "uf": "SP",
-     "valor": 33774
+     "valor": -58123
+    },
+    {
+     "id": 204533,
+     "nome": "Idilvan Alencar",
+     "partido": "PSB",
+     "uf": "CE",
+     "valor": -66480
+    },
+    {
+     "id": 220659,
+     "nome": "Dayany Bittencourt",
+     "partido": "UNIÃO",
+     "uf": "CE",
+     "valor": -70160
+    },
+    {
+     "id": 236423,
+     "nome": "Valdir Trindade",
+     "partido": "REPUBLICANOS",
+     "uf": "PB",
+     "valor": -71104
     }
    ],
    "url": "https://www.camara.leg.br/transparencia/gastos-parlamentares"
@@ -1899,15 +1896,15 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6691,
+    "ativos": 6697,
     "porVinculo": {
      "EFETIVO": 2361,
-     "COMISSIONADO": 4192,
+     "COMISSIONADO": 4198,
      "PARLAMENTAR": 83,
      "REQUISITADO": 55
     }
    },
-   "terceirizados": 3277,
+   "terceirizados": 3278,
    "moradia": {
     "imovelFuncional": 63,
     "auxilioMoradia": 3,
