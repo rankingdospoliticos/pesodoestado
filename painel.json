@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-26T21:48:13.504Z",
+ "geradoEm": "2026-12-27T05:42:58.268Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-26T21:48:27.207Z",
-   "duracaoMs": 13702
+   "coletadoEm": "2026-12-27T05:43:11.199Z",
+   "duracaoMs": 12930
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-26T21:48:32.502Z",
-   "duracaoMs": 5295
+   "coletadoEm": "2026-12-27T05:43:17.056Z",
+   "duracaoMs": 5857
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-26T21:48:46.004Z",
-   "duracaoMs": 13502
+   "coletadoEm": "2026-12-27T05:43:36.344Z",
+   "duracaoMs": 19288
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-26T21:48:46.687Z",
-   "duracaoMs": 683
+   "coletadoEm": "2026-12-27T05:43:37.104Z",
+   "duracaoMs": 760
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-26T21:51:33.376Z",
-   "duracaoMs": 166689
+   "coletadoEm": "2026-12-27T05:43:37.406Z",
+   "duracaoMs": 302
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-26T21:48:13.504Z"
+   "verificadoEm": "2026-12-27T05:42:58.268Z"
   }
  },
  "dados": {
@@ -1114,7 +1114,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-26",
+     "data": "2026-12-27",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
