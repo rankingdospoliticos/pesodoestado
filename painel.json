@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-28T01:04:22.429Z",
+ "geradoEm": "2026-12-28T11:27:16.406Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-28T01:04:31.878Z",
-   "duracaoMs": 9447
+   "coletadoEm": "2026-12-28T11:27:24.974Z",
+   "duracaoMs": 8567
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-28T01:04:37.640Z",
-   "duracaoMs": 5762
+   "coletadoEm": "2026-12-28T11:27:29.819Z",
+   "duracaoMs": 4845
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-28T01:04:50.716Z",
-   "duracaoMs": 13076
+   "coletadoEm": "2026-12-28T11:27:43.548Z",
+   "duracaoMs": 13728
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-28T01:04:51.449Z",
-   "duracaoMs": 733
+   "coletadoEm": "2026-12-28T11:27:43.848Z",
+   "duracaoMs": 300
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-28T01:04:51.664Z",
-   "duracaoMs": 215
+   "coletadoEm": "2026-12-28T11:27:44.757Z",
+   "duracaoMs": 909
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-28T01:04:22.429Z"
+   "verificadoEm": "2026-12-28T11:27:16.406Z"
   }
  },
  "dados": {
@@ -1132,12 +1132,12 @@
   },
   "camara": {
    "ano": 2026,
-   "total": -149968638,
-   "lancamentos": 184792,
+   "total": -149970039,
+   "lancamentos": 184791,
    "deputadosComGasto": 570,
-   "mediaPorDeputado": -263103,
+   "mediaPorDeputado": -263105,
    "ultimaDataDocumento": "2026-12-22",
-   "arquivoAtualizadoEm": "Sun, 27 Dec 2026 06:34:43 GMT",
+   "arquivoAtualizadoEm": "Mon, 28 Dec 2026 06:36:35 GMT",
    "porMes": [
     {
      "mes": 1,
@@ -1145,7 +1145,7 @@
     },
     {
      "mes": 2,
-     "valor": -14315121
+     "valor": -14315122
     },
     {
      "mes": 3,
@@ -1181,7 +1181,7 @@
     },
     {
      "mes": 11,
-     "valor": -18624406
+     "valor": -18625807
     },
     {
      "mes": 12,
@@ -1191,7 +1191,7 @@
    "porCategoria": [
     {
      "nome": "PASSAGEM AÉREA - SIGEPA",
-     "valor": 39763802
+     "valor": 39762401
     },
     {
      "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
@@ -1395,7 +1395,7 @@
     },
     {
      "nome": "RJ",
-     "valor": -11568845
+     "valor": -11570246
     },
     {
      "nome": "BA",
@@ -1413,7 +1413,7 @@
    "porFornecedor": [
     {
      "nome": "LATAM Airlines Brasil",
-     "valor": 24361990
+     "valor": 24360590
     },
     {
      "nome": "Gol Linhas Aéreas",
@@ -1889,9 +1889,9 @@
    "folha": {
     "ano": 2026,
     "mes": 11,
-    "registros": 11180,
-    "bruto": 336421699,
-    "liquido": 236352210,
+    "registros": 11301,
+    "bruto": 336173389,
+    "liquido": 236243563,
     "abateTeto": 15585521,
     "contrachequesComAbateTeto": 1924
    },
