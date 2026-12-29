@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-28T22:26:35.455Z",
+ "geradoEm": "2026-12-29T07:04:23.405Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-28T22:26:48.481Z",
-   "duracaoMs": 13025
+   "coletadoEm": "2026-12-29T07:04:32.778Z",
+   "duracaoMs": 9372
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-28T22:26:54.035Z",
-   "duracaoMs": 5553
+   "coletadoEm": "2026-12-29T07:04:38.611Z",
+   "duracaoMs": 5833
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-28T22:27:16.836Z",
-   "duracaoMs": 22801
+   "coletadoEm": "2026-12-29T07:04:49.717Z",
+   "duracaoMs": 11105
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-28T22:27:17.282Z",
-   "duracaoMs": 446
+   "coletadoEm": "2026-12-29T07:04:50.035Z",
+   "duracaoMs": 318
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-28T22:27:17.861Z",
-   "duracaoMs": 579
+   "coletadoEm": "2026-12-29T07:04:50.230Z",
+   "duracaoMs": 195
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-28T22:26:35.455Z"
+   "verificadoEm": "2026-12-29T07:04:23.405Z"
   }
  },
  "dados": {
@@ -1114,7 +1114,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-28",
+     "data": "2026-12-29",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
@@ -1132,12 +1132,12 @@
   },
   "camara": {
    "ano": 2026,
-   "total": -149970039,
-   "lancamentos": 184791,
+   "total": -150997213,
+   "lancamentos": 185225,
    "deputadosComGasto": 570,
-   "mediaPorDeputado": -263105,
-   "ultimaDataDocumento": "2026-12-22",
-   "arquivoAtualizadoEm": "Mon, 28 Dec 2026 06:36:35 GMT",
+   "mediaPorDeputado": -264907,
+   "ultimaDataDocumento": "2026-12-27",
+   "arquivoAtualizadoEm": "Tue, 29 Dec 2026 06:39:33 GMT",
    "porMes": [
     {
      "mes": 1,
@@ -1145,7 +1145,7 @@
     },
     {
      "mes": 2,
-     "valor": -14315122
+     "valor": -14315121
     },
     {
      "mes": 3,
@@ -1161,11 +1161,11 @@
     },
     {
      "mes": 6,
-     "valor": -8069084
+     "valor": -8069374
     },
     {
      "mes": 7,
-     "valor": -6465677
+     "valor": -6467432
     },
     {
      "mes": 8,
@@ -1173,19 +1173,19 @@
     },
     {
      "mes": 9,
-     "valor": -6574221
+     "valor": -6575801
     },
     {
      "mes": 10,
-     "valor": -20878659
+     "valor": -20986214
     },
     {
      "mes": 11,
-     "valor": -18625807
+     "valor": -19157470
     },
     {
      "mes": 12,
-     "valor": -5281181
+     "valor": -5665512
     }
    ],
    "porCategoria": [
@@ -1219,11 +1219,11 @@
     },
     {
      "nome": "ASSINATURA DE PUBLICAÇÕES",
-     "valor": -66790
+     "valor": -66990
     },
     {
      "nome": "SERVIÇOS POSTAIS",
-     "valor": -118813
+     "valor": -129313
     },
     {
      "nome": "PASSAGENS TERRESTRES, MARÍTIMAS OU FLUVIAIS",
@@ -1235,7 +1235,7 @@
     },
     {
      "nome": "PASSAGEM AÉREA - REEMBOLSO",
-     "valor": -843950
+     "valor": -845935
     }
    ],
    "porPartido": [
@@ -1257,7 +1257,7 @@
     },
     {
      "nome": "NOVO",
-     "valor": -788146
+     "valor": -798542
     },
     {
      "nome": "REDE",
@@ -1265,15 +1265,15 @@
     },
     {
      "nome": "SOLIDARIEDADE",
-     "valor": -1536268
+     "valor": -1561168
     },
     {
      "nome": "PSOL",
-     "valor": -2033608
+     "valor": -2036178
     },
     {
      "nome": "PDT",
-     "valor": -2091733
+     "valor": -2123777
     },
     {
      "nome": "PV",
@@ -1281,45 +1281,45 @@
     },
     {
      "nome": "PCdoB",
-     "valor": -2954795
+     "valor": -2956450
     },
     {
      "nome": "PSB",
-     "valor": -4593015
+     "valor": -4637111
     },
     {
      "nome": "PSDB",
-     "valor": -5281826
+     "valor": -5305822
     },
     {
      "nome": "PODE",
-     "valor": -10197747
+     "valor": -10363378
     },
     {
      "nome": "MDB",
-     "valor": -10883437
+     "valor": -10982982
     }
    ],
    "porUF": [
     {
      "nome": "AL",
-     "valor": -1583820
+     "valor": -1587263
     },
     {
      "nome": "AM",
-     "valor": -1696120
+     "valor": -1736620
     },
     {
      "nome": "SE",
-     "valor": -2111718
+     "valor": -2113550
     },
     {
      "nome": "DF",
-     "valor": -2213923
+     "valor": -2214673
     },
     {
      "nome": "MT",
-     "valor": -2220333
+     "valor": -2238633
     },
     {
      "nome": "AP",
@@ -1327,87 +1327,87 @@
     },
     {
      "nome": "RO",
-     "valor": -2779613
+     "valor": -2786934
     },
     {
      "nome": "TO",
-     "valor": -2881038
+     "valor": -2882012
     },
     {
      "nome": "ES",
-     "valor": -2897411
-    },
-    {
-     "nome": "AC",
-     "valor": -3061389
+     "valor": -2937745
     },
     {
      "nome": "RN",
-     "valor": -3085688
+     "valor": -3091440
+    },
+    {
+     "nome": "AC",
+     "valor": -3098439
     },
     {
      "nome": "RR",
-     "valor": -3109042
+     "valor": -3109702
     },
     {
      "nome": "MS",
-     "valor": -3246986
+     "valor": -3255340
     },
     {
      "nome": "PA",
-     "valor": -3318844
+     "valor": -3325164
     },
     {
      "nome": "PI",
-     "valor": -3421459
+     "valor": -3473256
     },
     {
      "nome": "SC",
-     "valor": -3931914
+     "valor": -3972637
     },
     {
      "nome": "PB",
-     "valor": -4395414
+     "valor": -4439738
     },
     {
      "nome": "MA",
-     "valor": -4410046
+     "valor": -4564182
     },
     {
      "nome": "CE",
-     "valor": -5853008
+     "valor": -5855651
     },
     {
      "nome": "GO",
-     "valor": -6704273
+     "valor": -6711108
     },
     {
      "nome": "PE",
-     "valor": -6957272
+     "valor": -6960230
     },
     {
      "nome": "PR",
-     "valor": -9270084
+     "valor": -9360692
     },
     {
      "nome": "RS",
-     "valor": -9426869
+     "valor": -9489969
     },
     {
      "nome": "RJ",
-     "valor": -11570246
+     "valor": -11678465
     },
     {
      "nome": "BA",
-     "valor": -12374632
+     "valor": -12433719
     },
     {
      "nome": "MG",
-     "valor": -15576004
+     "valor": -15707332
     },
     {
      "nome": "SP",
-     "valor": -18327346
+     "valor": -18422070
     }
    ],
    "porFornecedor": [
@@ -1507,7 +1507,7 @@
      "nome": "Helio Lopes",
      "partido": "PL",
      "uf": "RJ",
-     "valor": 114460
+     "valor": 113455
     },
     {
      "id": 204427,
@@ -1542,7 +1542,7 @@
      "nome": "Inácio Arruda",
      "partido": "PCdoB",
      "uf": "CE",
-     "valor": 80186
+     "valor": 79936
     },
     {
      "id": 204533,
@@ -1570,7 +1570,7 @@
      "nome": "Silvio Costa Filho",
      "partido": "REPUBLICANOS",
      "uf": "PE",
-     "valor": 44426
+     "valor": 43010
     },
     {
      "id": 74161,
@@ -1896,10 +1896,10 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6697,
+    "ativos": 6694,
     "porVinculo": {
      "EFETIVO": 2361,
-     "COMISSIONADO": 4198,
+     "COMISSIONADO": 4195,
      "PARLAMENTAR": 83,
      "REQUISITADO": 55
     }
