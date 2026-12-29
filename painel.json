@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-29T17:14:47.465Z",
+ "geradoEm": "2026-12-29T23:36:15.432Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-29T17:14:57.730Z",
-   "duracaoMs": 10264
+   "coletadoEm": "2026-12-29T23:36:24.579Z",
+   "duracaoMs": 9146
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-29T17:15:02.555Z",
-   "duracaoMs": 4825
+   "coletadoEm": "2026-12-29T23:36:29.438Z",
+   "duracaoMs": 4859
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-29T17:15:13.471Z",
-   "duracaoMs": 10916
+   "coletadoEm": "2026-12-29T23:36:53.206Z",
+   "duracaoMs": 23767
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-29T17:15:13.902Z",
-   "duracaoMs": 431
+   "coletadoEm": "2026-12-29T23:36:53.587Z",
+   "duracaoMs": 380
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-29T17:15:14.832Z",
-   "duracaoMs": 930
+   "coletadoEm": "2026-12-29T23:36:53.868Z",
+   "duracaoMs": 281
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-29T17:14:47.465Z"
+   "verificadoEm": "2026-12-29T23:36:15.432Z"
   }
  },
  "dados": {
@@ -1600,10 +1600,10 @@
    "url": "https://www12.senado.leg.br/transparencia",
    "ceaps": {
     "ano": 2026,
-    "total": 33163270,
-    "lancamentos": 19455,
+    "total": 33210891,
+    "lancamentos": 19501,
     "senadoresComGasto": 91,
-    "mediaPorSenador": 364432,
+    "mediaPorSenador": 364955,
     "ultimaDataDocumento": "2026-12-25",
     "porMes": [
      {
@@ -1640,37 +1640,37 @@
      },
      {
       "mes": 9,
-      "valor": 2020555
+      "valor": 2022955
      },
      {
       "mes": 10,
-      "valor": 3008783
+      "valor": 3009262
      },
      {
       "mes": 11,
-      "valor": 2908658
+      "valor": 2925403
      },
      {
       "mes": 12,
-      "valor": 1726866
+      "valor": 1754863
      }
     ],
     "porTipo": [
      {
       "nome": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-      "valor": 8489340
+      "valor": 8499296
      },
      {
       "nome": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-      "valor": 6549175
+      "valor": 6549221
      },
      {
       "nome": "Passagens aéreas, aquáticas e terrestres nacionais",
-      "valor": 6506769
+      "valor": 6536533
      },
      {
       "nome": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-      "valor": 5283829
+      "valor": 5289782
      },
      {
       "nome": "Divulgação da atividade parlamentar",
@@ -1678,7 +1678,7 @@
      },
      {
       "nome": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-      "valor": 1257952
+      "valor": 1259854
      },
      {
       "nome": "Não informado",
@@ -1692,19 +1692,19 @@
     "porPartido": [
      {
       "nome": "PSD",
-      "valor": 5756341
+      "valor": 5759724
      },
      {
       "nome": "PL",
-      "valor": 5422730
+      "valor": 5428225
      },
      {
       "nome": "PT",
-      "valor": 4331815
+      "valor": 4361227
      },
      {
       "nome": "MDB",
-      "valor": 3101908
+      "valor": 3110529
      },
      {
       "nome": "PP",
@@ -1736,7 +1736,7 @@
      },
      {
       "nome": "S/Partido",
-      "valor": 213406
+      "valor": 213865
      },
      {
       "nome": "NOVO",
@@ -1750,6 +1750,13 @@
       "partido": "PSD",
       "uf": "AM",
       "valor": 607854
+     },
+     {
+      "id": 5012,
+      "nome": "RANDOLFE RODRIGUES",
+      "partido": "PT",
+      "uf": "AP",
+      "valor": 601960
      },
      {
       "id": 4811,
@@ -1771,13 +1778,6 @@
       "partido": "PT",
       "uf": "PA",
       "valor": 572909
-     },
-     {
-      "id": 5012,
-      "nome": "RANDOLFE RODRIGUES",
-      "partido": "PT",
-      "uf": "AP",
-      "valor": 572548
      },
      {
       "id": 5959,
