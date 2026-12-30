@@ -1,43 +1,40 @@
 {
- "geradoEm": "2026-12-30T06:22:42.552Z",
+ "geradoEm": "2026-12-30T16:59:20.562Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-30T06:22:50.577Z",
-   "duracaoMs": 8024
+   "coletadoEm": "2026-12-30T16:59:31.842Z",
+   "duracaoMs": 11278
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
-   "status": "erro",
-   "erro": "fetch failed",
-   "tentadoEm": "2026-12-30T06:22:42.552Z",
-   "coletadoEm": "2026-12-29T23:36:29.438Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-30T16:59:37.788Z",
+   "duracaoMs": 5946
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
-   "status": "erro",
-   "erro": "fetch failed",
-   "tentadoEm": "2026-12-30T06:22:42.552Z",
-   "coletadoEm": "2026-12-29T23:36:53.206Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-30T16:59:55.808Z",
+   "duracaoMs": 18019
   },
   "ibge": {
    "nome": "IBGE (população)",
-   "status": "erro",
-   "erro": "HTTP 403 em https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N1%5Ball%5D",
-   "tentadoEm": "2026-12-30T06:22:42.552Z",
-   "coletadoEm": "2026-12-29T23:36:53.587Z"
+   "status": "ok",
+   "coletadoEm": "2026-12-30T16:59:56.264Z",
+   "duracaoMs": 456
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-30T06:24:48.867Z",
-   "duracaoMs": 61
+   "coletadoEm": "2026-12-30T16:59:56.601Z",
+   "duracaoMs": 337
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-30T06:22:42.552Z"
+   "verificadoEm": "2026-12-30T16:59:20.562Z"
   }
  },
  "dados": {
@@ -47,10 +44,6 @@
     "nome": "Dívida bruta do governo geral",
     "unidade": "% do PIB",
     "historico": [
-     {
-      "data": "2022-11-01",
-      "valor": 72.95
-     },
      {
       "data": "2022-12-01",
       "valor": 71.68
@@ -238,11 +231,15 @@
      {
       "data": "2026-10-01",
       "valor": 83.28
+     },
+     {
+      "data": "2026-11-01",
+      "valor": 83.61
      }
     ],
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 83.28
+     "data": "2026-11-01",
+     "valor": 83.61
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=13762"
    },
@@ -251,8 +248,8 @@
     "nome": "Dívida bruta do governo geral",
     "unidade": "R$ milhões",
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 11268267.83
+     "data": "2026-11-01",
+     "valor": 11378704.16
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=13761"
    },
@@ -261,10 +258,6 @@
     "nome": "Dívida líquida do setor público",
     "unidade": "% do PIB",
     "historico": [
-     {
-      "data": "2022-11-01",
-      "valor": 55.81
-     },
      {
       "data": "2022-12-01",
       "valor": 56.13
@@ -452,11 +445,15 @@
      {
       "data": "2026-10-01",
       "valor": 69.34
+     },
+     {
+      "data": "2026-11-01",
+      "valor": 69.64
      }
     ],
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 69.34
+     "data": "2026-11-01",
+     "valor": 69.64
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=4513"
    },
@@ -465,10 +462,6 @@
     "nome": "Déficit primário do setor público, 12 meses (NFSP)",
     "unidade": "% do PIB",
     "historico": [
-     {
-      "data": "2022-11-01",
-      "valor": -1.38
-     },
      {
       "data": "2022-12-01",
       "valor": -1.25
@@ -656,11 +649,15 @@
      {
       "data": "2026-10-01",
       "valor": 0.4
+     },
+     {
+      "data": "2026-11-01",
+      "valor": 0.38
      }
     ],
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 0.4
+     "data": "2026-11-01",
+     "valor": 0.38
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=5793"
    },
@@ -669,8 +666,8 @@
     "nome": "Déficit primário do setor público, 12 meses (NFSP)",
     "unidade": "R$ milhões",
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 53455.93
+     "data": "2026-11-01",
+     "valor": 51442.23
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=5078"
    },
@@ -679,10 +676,6 @@
     "nome": "Déficit nominal do setor público, 12 meses",
     "unidade": "% do PIB",
     "historico": [
-     {
-      "data": "2022-11-01",
-      "valor": 4.44
-     },
      {
       "data": "2022-12-01",
       "valor": 4.57
@@ -870,11 +863,15 @@
      {
       "data": "2026-10-01",
       "valor": 9.38
+     },
+     {
+      "data": "2026-11-01",
+      "valor": 9.41
      }
     ],
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 9.38
+     "data": "2026-11-01",
+     "valor": 9.41
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=5727"
    },
@@ -883,8 +880,8 @@
     "nome": "Déficit nominal do setor público, 12 meses",
     "unidade": "R$ milhões",
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 1269503.85
+     "data": "2026-11-01",
+     "valor": 1281266.66
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=5012"
    },
@@ -893,10 +890,6 @@
     "nome": "Juros nominais do setor público, 12 meses",
     "unidade": "% do PIB",
     "historico": [
-     {
-      "data": "2022-11-01",
-      "valor": 5.82
-     },
      {
       "data": "2022-12-01",
       "valor": 5.82
@@ -1084,11 +1077,15 @@
      {
       "data": "2026-10-01",
       "valor": 8.99
+     },
+     {
+      "data": "2026-11-01",
+      "valor": 9.04
      }
     ],
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 8.99
+     "data": "2026-11-01",
+     "valor": 9.04
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=5760"
    },
@@ -1097,8 +1094,8 @@
     "nome": "Juros nominais do setor público, 12 meses",
     "unidade": "R$ milhões",
     "ultimo": {
-     "data": "2026-10-01",
-     "valor": 1216047.92
+     "data": "2026-11-01",
+     "valor": 1229824.43
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=5045"
    },
@@ -1135,16 +1132,16 @@
   },
   "camara": {
    "ano": 2026,
-   "total": -150997213,
-   "lancamentos": 185225,
+   "total": -152134222,
+   "lancamentos": 186607,
    "deputadosComGasto": 570,
-   "mediaPorDeputado": -264907,
-   "ultimaDataDocumento": "2026-12-27",
-   "arquivoAtualizadoEm": "Tue, 29 Dec 2026 06:39:33 GMT",
+   "mediaPorDeputado": -266902,
+   "ultimaDataDocumento": "2026-12-29",
+   "arquivoAtualizadoEm": "Wed, 30 Dec 2026 06:32:53 GMT",
    "porMes": [
     {
      "mes": 1,
-     "valor": -14556271
+     "valor": -14558718
     },
     {
      "mes": 2,
@@ -1152,49 +1149,49 @@
     },
     {
      "mes": 3,
-     "valor": -15677349
+     "valor": -15684252
     },
     {
      "mes": 4,
-     "valor": -15533169
+     "valor": -15537572
     },
     {
      "mes": 5,
-     "valor": -17775006
+     "valor": -17781540
     },
     {
      "mes": 6,
-     "valor": -8069374
+     "valor": -8081301
     },
     {
      "mes": 7,
-     "valor": -6467432
+     "valor": -6516033
     },
     {
      "mes": 8,
-     "valor": -6218495
+     "valor": -5811067
     },
     {
      "mes": 9,
-     "valor": -6575801
+     "valor": -6578382
     },
     {
      "mes": 10,
-     "valor": -20986214
+     "valor": -21086110
     },
     {
      "mes": 11,
-     "valor": -19157470
+     "valor": -19642604
     },
     {
      "mes": 12,
-     "valor": -5665512
+     "valor": -6541520
     }
    ],
    "porCategoria": [
     {
      "nome": "PASSAGEM AÉREA - SIGEPA",
-     "valor": 39762401
+     "valor": 40088372
     },
     {
      "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
@@ -1226,11 +1223,11 @@
     },
     {
      "nome": "SERVIÇOS POSTAIS",
-     "valor": -129313
+     "valor": -130376
     },
     {
      "nome": "PASSAGENS TERRESTRES, MARÍTIMAS OU FLUVIAIS",
-     "valor": -133042
+     "valor": -134117
     },
     {
      "nome": "LOCAÇÃO OU FRETAMENTO DE EMBARCAÇÕES",
@@ -1238,189 +1235,189 @@
     },
     {
      "nome": "PASSAGEM AÉREA - REEMBOLSO",
-     "valor": -845935
+     "valor": -870248
     }
    ],
    "porPartido": [
     {
      "nome": "MISSÃO",
-     "valor": 33774
+     "valor": 36150
     },
     {
      "nome": "PRD",
-     "valor": -212306
+     "valor": -212686
     },
     {
      "nome": "AVANTE",
-     "valor": -477885
+     "valor": -469441
     },
     {
      "nome": "CIDADANIA",
-     "valor": -611825
+     "valor": -611942
     },
     {
      "nome": "NOVO",
-     "valor": -798542
+     "valor": -811762
     },
     {
      "nome": "REDE",
-     "valor": -907018
+     "valor": -897735
     },
     {
      "nome": "SOLIDARIEDADE",
-     "valor": -1561168
+     "valor": -1562554
     },
     {
      "nome": "PSOL",
-     "valor": -2036178
+     "valor": -2073167
     },
     {
      "nome": "PDT",
-     "valor": -2123777
+     "valor": -2133951
     },
     {
      "nome": "PV",
-     "valor": -2132233
+     "valor": -2136510
     },
     {
      "nome": "PCdoB",
-     "valor": -2956450
+     "valor": -2942864
     },
     {
      "nome": "PSB",
-     "valor": -4637111
+     "valor": -4636044
     },
     {
      "nome": "PSDB",
-     "valor": -5305822
+     "valor": -5358131
     },
     {
      "nome": "PODE",
-     "valor": -10363378
+     "valor": -10427592
     },
     {
      "nome": "MDB",
-     "valor": -10982982
+     "valor": -11067508
     }
    ],
    "porUF": [
     {
      "nome": "AL",
-     "valor": -1587263
+     "valor": -1577884
     },
     {
      "nome": "AM",
-     "valor": -1736620
+     "valor": -1760642
     },
     {
      "nome": "SE",
-     "valor": -2113550
+     "valor": -2166576
     },
     {
      "nome": "DF",
-     "valor": -2214673
+     "valor": -2225858
     },
     {
      "nome": "MT",
-     "valor": -2238633
+     "valor": -2243775
     },
     {
      "nome": "AP",
-     "valor": -2316851
+     "valor": -2299721
     },
     {
      "nome": "RO",
-     "valor": -2786934
-    },
-    {
-     "nome": "TO",
-     "valor": -2882012
+     "valor": -2795058
     },
     {
      "nome": "ES",
-     "valor": -2937745
+     "valor": -2934959
     },
     {
-     "nome": "RN",
-     "valor": -3091440
+     "nome": "TO",
+     "valor": -3009062
     },
     {
      "nome": "AC",
-     "valor": -3098439
+     "valor": -3087228
+    },
+    {
+     "nome": "RN",
+     "valor": -3091913
     },
     {
      "nome": "RR",
-     "valor": -3109702
+     "valor": -3145691
     },
     {
      "nome": "MS",
-     "valor": -3255340
+     "valor": -3274368
     },
     {
      "nome": "PA",
-     "valor": -3325164
+     "valor": -3314572
     },
     {
      "nome": "PI",
-     "valor": -3473256
+     "valor": -3522381
     },
     {
      "nome": "SC",
-     "valor": -3972637
+     "valor": -3981546
     },
     {
      "nome": "PB",
-     "valor": -4439738
+     "valor": -4459716
     },
     {
      "nome": "MA",
-     "valor": -4564182
+     "valor": -4779489
     },
     {
      "nome": "CE",
-     "valor": -5855651
+     "valor": -5881062
     },
     {
      "nome": "GO",
-     "valor": -6711108
+     "valor": -6914918
     },
     {
      "nome": "PE",
-     "valor": -6960230
+     "valor": -7013352
     },
     {
      "nome": "PR",
-     "valor": -9360692
+     "valor": -9394572
     },
     {
      "nome": "RS",
-     "valor": -9489969
+     "valor": -9521840
     },
     {
      "nome": "RJ",
-     "valor": -11678465
+     "valor": -11768578
     },
     {
      "nome": "BA",
-     "valor": -12433719
+     "valor": -12466753
     },
     {
      "nome": "MG",
-     "valor": -15707332
+     "valor": -15777051
     },
     {
      "nome": "SP",
-     "valor": -18422070
+     "valor": -18491332
     }
    ],
    "porFornecedor": [
     {
      "nome": "LATAM Airlines Brasil",
-     "valor": 24360590
+     "valor": 24489281
     },
     {
      "nome": "Gol Linhas Aéreas",
-     "valor": 8115789
+     "valor": 8313067
     },
     {
      "nome": "Azul Linhas Aéreas",
@@ -1464,46 +1461,46 @@
      "valor": 180489
     },
     {
-     "id": 178946,
-     "nome": "Soraya Santos",
-     "partido": "PL",
-     "uf": "RJ",
-     "valor": 164549
-    },
-    {
      "id": 220645,
      "nome": "Erika Hilton",
      "partido": "PSOL",
      "uf": "SP",
-     "valor": 153299
+     "valor": 163251
     },
     {
      "id": 74079,
      "nome": "José Priante",
      "partido": "MDB",
      "uf": "PA",
-     "valor": 150959
-    },
-    {
-     "id": 74858,
-     "nome": "Lindbergh Farias",
-     "partido": "PT",
-     "uf": "RJ",
-     "valor": 147783
-    },
-    {
-     "id": 220650,
-     "nome": "Paulo Alexandre Barbosa",
-     "partido": "PSD",
-     "uf": "SP",
-     "valor": 145879
+     "valor": 157557
     },
     {
      "id": 74075,
      "nome": "Elcione Barbalho",
      "partido": "MDB",
      "uf": "PA",
-     "valor": 145697
+     "valor": 149857
+    },
+    {
+     "id": 74858,
+     "nome": "Lindbergh Farias",
+     "partido": "PT",
+     "uf": "RJ",
+     "valor": 149401
+    },
+    {
+     "id": 220650,
+     "nome": "Paulo Alexandre Barbosa",
+     "partido": "PSD",
+     "uf": "SP",
+     "valor": 148447
+    },
+    {
+     "id": 178946,
+     "nome": "Soraya Santos",
+     "partido": "PL",
+     "uf": "RJ",
+     "valor": 141520
     },
     {
      "id": 204444,
@@ -1513,6 +1510,13 @@
      "valor": 113455
     },
     {
+     "id": 178882,
+     "nome": "André Fufuca",
+     "partido": "PP",
+     "uf": "MA",
+     "valor": 104907
+    },
+    {
      "id": 204427,
      "nome": "Fernando Rodolfo",
      "partido": "PRD",
@@ -1520,25 +1524,18 @@
      "valor": 102896
     },
     {
-     "id": 178882,
-     "nome": "André Fufuca",
-     "partido": "PP",
-     "uf": "MA",
-     "valor": 100462
-    },
-    {
      "id": 220637,
      "nome": "Marina Silva",
      "partido": "REDE",
      "uf": "SP",
-     "valor": 94603
+     "valor": 101690
     },
     {
      "id": 160541,
      "nome": "Arthur Lira",
      "partido": "PP",
      "uf": "AL",
-     "valor": 80190
+     "valor": 82719
     },
     {
      "id": 74295,
@@ -1552,14 +1549,14 @@
      "nome": "Idilvan Alencar",
      "partido": "PSB",
      "uf": "CE",
-     "valor": 69863
+     "valor": 74337
     },
     {
      "id": 73441,
      "nome": "Celso Russomanno",
      "partido": "REPUBLICANOS",
      "uf": "SP",
-     "valor": 64611
+     "valor": 63256
     },
     {
      "id": 235620,
@@ -1573,14 +1570,14 @@
      "nome": "Silvio Costa Filho",
      "partido": "REPUBLICANOS",
      "uf": "PE",
-     "valor": 43010
+     "valor": 44650
     },
     {
      "id": 74161,
      "nome": "Reginaldo Lopes",
      "partido": "PT",
      "uf": "MG",
-     "valor": 39674
+     "valor": 40813
     },
     {
      "id": 220715,
@@ -1594,7 +1591,7 @@
      "nome": "Kim Kataguiri",
      "partido": "MISSÃO",
      "uf": "SP",
-     "valor": 33774
+     "valor": 36150
     }
    ],
    "url": "https://www.camara.leg.br/transparencia/gastos-parlamentares"
@@ -1899,12 +1896,12 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6694,
+    "ativos": 6695,
     "porVinculo": {
      "EFETIVO": 2361,
      "COMISSIONADO": 4195,
      "PARLAMENTAR": 83,
-     "REQUISITADO": 55
+     "REQUISITADO": 56
     }
    },
    "terceirizados": 3278,
@@ -2060,8 +2057,8 @@
    }
   },
   "derivados": {
-   "dividaPorHabitante": 52603,
-   "jurosPorSegundo": 38561
+   "dividaPorHabitante": 53119,
+   "jurosPorSegundo": 38997
   }
  }
 }
