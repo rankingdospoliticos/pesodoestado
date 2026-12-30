@@ -1,40 +1,43 @@
 {
- "geradoEm": "2026-12-29T23:36:15.432Z",
+ "geradoEm": "2026-12-30T06:22:42.552Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-29T23:36:24.579Z",
-   "duracaoMs": 9146
+   "coletadoEm": "2026-12-30T06:22:50.577Z",
+   "duracaoMs": 8024
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
-   "status": "ok",
-   "coletadoEm": "2026-12-29T23:36:29.438Z",
-   "duracaoMs": 4859
+   "status": "erro",
+   "erro": "fetch failed",
+   "tentadoEm": "2026-12-30T06:22:42.552Z",
+   "coletadoEm": "2026-12-29T23:36:29.438Z"
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
-   "status": "ok",
-   "coletadoEm": "2026-12-29T23:36:53.206Z",
-   "duracaoMs": 23767
+   "status": "erro",
+   "erro": "fetch failed",
+   "tentadoEm": "2026-12-30T06:22:42.552Z",
+   "coletadoEm": "2026-12-29T23:36:53.206Z"
   },
   "ibge": {
    "nome": "IBGE (população)",
-   "status": "ok",
-   "coletadoEm": "2026-12-29T23:36:53.587Z",
-   "duracaoMs": 380
+   "status": "erro",
+   "erro": "HTTP 403 em https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N1%5Ball%5D",
+   "tentadoEm": "2026-12-30T06:22:42.552Z",
+   "coletadoEm": "2026-12-29T23:36:53.587Z"
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-29T23:36:53.868Z",
-   "duracaoMs": 281
+   "coletadoEm": "2026-12-30T06:24:48.867Z",
+   "duracaoMs": 61
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-29T23:36:15.432Z"
+   "verificadoEm": "2026-12-30T06:22:42.552Z"
   }
  },
  "dados": {
@@ -1114,7 +1117,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-29",
+     "data": "2026-12-30",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
