@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-30T23:37:35.632Z",
+ "geradoEm": "2026-12-31T06:18:19.874Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-30T23:37:44.937Z",
-   "duracaoMs": 9304
+   "coletadoEm": "2026-12-31T06:18:29.294Z",
+   "duracaoMs": 9419
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "ok",
-   "coletadoEm": "2026-12-30T23:37:51.107Z",
-   "duracaoMs": 6170
+   "coletadoEm": "2026-12-31T06:18:33.771Z",
+   "duracaoMs": 4477
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-30T23:38:12.277Z",
-   "duracaoMs": 21169
+   "coletadoEm": "2026-12-31T06:18:55.091Z",
+   "duracaoMs": 21320
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-30T23:38:12.690Z",
-   "duracaoMs": 413
+   "coletadoEm": "2026-12-31T06:18:55.450Z",
+   "duracaoMs": 359
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-30T23:38:12.873Z",
-   "duracaoMs": 183
+   "coletadoEm": "2026-12-31T06:19:11.825Z",
+   "duracaoMs": 16375
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-30T23:37:35.632Z"
+   "verificadoEm": "2026-12-31T06:18:19.874Z"
   }
  },
  "dados": {
@@ -1114,7 +1114,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-30",
+     "data": "2026-12-31",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
@@ -1604,7 +1604,7 @@
     "lancamentos": 19501,
     "senadoresComGasto": 91,
     "mediaPorSenador": 364955,
-    "ultimaDataDocumento": "2026-12-25",
+    "ultimaDataDocumento": "2026-12-31",
     "porMes": [
      {
       "mes": 1,
@@ -1896,15 +1896,15 @@
     "contrachequesComAbateTeto": 1924
    },
    "pessoal": {
-    "ativos": 6695,
+    "ativos": 6693,
     "porVinculo": {
      "EFETIVO": 2361,
-     "COMISSIONADO": 4195,
+     "COMISSIONADO": 4193,
      "PARLAMENTAR": 83,
      "REQUISITADO": 56
     }
    },
-   "terceirizados": 3278,
+   "terceirizados": 3276,
    "moradia": {
     "imovelFuncional": 63,
     "auxilioMoradia": 3,
