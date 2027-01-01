@@ -1,40 +1,41 @@
 {
- "geradoEm": "2026-12-31T23:35:58.585Z",
+ "geradoEm": "2027-01-01T06:51:37.627Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2026-12-31T23:36:07.895Z",
-   "duracaoMs": 9309
+   "coletadoEm": "2027-01-01T06:51:48.193Z",
+   "duracaoMs": 10565
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
-   "status": "ok",
-   "coletadoEm": "2026-12-31T23:36:12.235Z",
-   "duracaoMs": 4340
+   "status": "erro",
+   "erro": "HTTP 404 em https://www.camara.leg.br/cotas/Ano-2027.csv.zip",
+   "tentadoEm": "2027-01-01T06:51:37.627Z",
+   "coletadoEm": "2026-12-31T23:36:12.235Z"
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2026-12-31T23:36:31.915Z",
-   "duracaoMs": 19679
+   "coletadoEm": "2027-01-01T06:52:03.719Z",
+   "duracaoMs": 7692
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2026-12-31T23:36:32.296Z",
-   "duracaoMs": 381
+   "coletadoEm": "2027-01-01T06:52:04.035Z",
+   "duracaoMs": 316
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2026-12-31T23:36:32.475Z",
-   "duracaoMs": 179
+   "coletadoEm": "2027-01-01T06:52:15.554Z",
+   "duracaoMs": 11519
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2026-12-31T23:35:58.585Z"
+   "verificadoEm": "2027-01-01T06:51:37.627Z"
   }
  },
  "dados": {
@@ -44,10 +45,6 @@
     "nome": "Dívida bruta do governo geral",
     "unidade": "% do PIB",
     "historico": [
-     {
-      "data": "2022-12-01",
-      "valor": 71.68
-     },
      {
       "data": "2023-01-01",
       "valor": 71.38
@@ -259,10 +256,6 @@
     "unidade": "% do PIB",
     "historico": [
      {
-      "data": "2022-12-01",
-      "valor": 56.13
-     },
-     {
       "data": "2023-01-01",
       "valor": 55.21
      },
@@ -462,10 +455,6 @@
     "nome": "Déficit primário do setor público, 12 meses (NFSP)",
     "unidade": "% do PIB",
     "historico": [
-     {
-      "data": "2022-12-01",
-      "valor": -1.25
-     },
      {
       "data": "2023-01-01",
       "valor": -1.21
@@ -677,10 +666,6 @@
     "unidade": "% do PIB",
     "historico": [
      {
-      "data": "2022-12-01",
-      "valor": 4.57
-     },
-     {
       "data": "2023-01-01",
       "valor": 4.9
      },
@@ -890,10 +875,6 @@
     "nome": "Juros nominais do setor público, 12 meses",
     "unidade": "% do PIB",
     "historico": [
-     {
-      "data": "2022-12-01",
-      "valor": 5.82
-     },
      {
       "data": "2023-01-01",
       "valor": 6.11
@@ -1114,7 +1095,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2026-12-31",
+     "data": "2027-01-01",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
@@ -1599,301 +1580,25 @@
   "senado": {
    "url": "https://www12.senado.leg.br/transparencia",
    "ceaps": {
-    "ano": 2026,
-    "total": 33210891,
-    "lancamentos": 19501,
-    "senadoresComGasto": 91,
-    "mediaPorSenador": 364955,
-    "ultimaDataDocumento": "2026-12-31",
-    "porMes": [
-     {
-      "mes": 1,
-      "valor": 2645571
-     },
-     {
-      "mes": 2,
-      "valor": 2941291
-     },
-     {
-      "mes": 3,
-      "valor": 3732321
-     },
-     {
-      "mes": 4,
-      "valor": 3097780
-     },
-     {
-      "mes": 5,
-      "valor": 2981817
-     },
-     {
-      "mes": 6,
-      "valor": 2807904
-     },
-     {
-      "mes": 7,
-      "valor": 2735318
-     },
-     {
-      "mes": 8,
-      "valor": 2556404
-     },
-     {
-      "mes": 9,
-      "valor": 2022955
-     },
-     {
-      "mes": 10,
-      "valor": 3009262
-     },
-     {
-      "mes": 11,
-      "valor": 2925403
-     },
-     {
-      "mes": 12,
-      "valor": 1754863
-     }
-    ],
-    "porTipo": [
-     {
-      "nome": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-      "valor": 8499296
-     },
-     {
-      "nome": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-      "valor": 6549221
-     },
-     {
-      "nome": "Passagens aéreas, aquáticas e terrestres nacionais",
-      "valor": 6536533
-     },
-     {
-      "nome": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-      "valor": 5289782
-     },
-     {
-      "nome": "Divulgação da atividade parlamentar",
-      "valor": 4874878
-     },
-     {
-      "nome": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-      "valor": 1259854
-     },
-     {
-      "nome": "Não informado",
-      "valor": 200157
-     },
-     {
-      "nome": "Serviços de Segurança Privada",
-      "valor": 1170
-     }
-    ],
-    "porPartido": [
-     {
-      "nome": "PSD",
-      "valor": 5759724
-     },
-     {
-      "nome": "PL",
-      "valor": 5428225
-     },
-     {
-      "nome": "PT",
-      "valor": 4361227
-     },
-     {
-      "nome": "MDB",
-      "valor": 3110529
-     },
-     {
-      "nome": "PP",
-      "valor": 3062268
-     },
-     {
-      "nome": "REPUBLICANOS",
-      "valor": 2145180
-     },
-     {
-      "nome": "PSB",
-      "valor": 2061912
-     },
-     {
-      "nome": "PODE",
-      "valor": 1531037
-     },
-     {
-      "nome": "UNIÃO",
-      "valor": 1092263
-     },
-     {
-      "nome": "AVANTE",
-      "valor": 469937
-     },
-     {
-      "nome": "PSDB",
-      "valor": 306731
-     },
-     {
-      "nome": "S/Partido",
-      "valor": 213865
-     },
-     {
-      "nome": "NOVO",
-      "valor": 101548
-     }
-    ],
-    "maioresGastos": [
-     {
-      "id": 5525,
-      "nome": "OMAR AZIZ",
-      "partido": "PSD",
-      "uf": "AM",
-      "valor": 607854
-     },
-     {
-      "id": 5012,
-      "nome": "RANDOLFE RODRIGUES",
-      "partido": "PT",
-      "uf": "AP",
-      "valor": 601960
-     },
-     {
-      "id": 4811,
-      "nome": "LAÉRCIO OLIVEIRA",
-      "partido": "PP",
-      "uf": "SE",
-      "valor": 593873
-     },
-     {
-      "id": 4994,
-      "nome": "EDUARDO BRAGA",
-      "partido": "MDB",
-      "uf": "AM",
-      "valor": 584699
-     },
-     {
-      "id": 4639,
-      "nome": "BETO FARO",
-      "partido": "PT",
-      "uf": "PA",
-      "valor": 572909
-     },
-     {
-      "id": 5959,
-      "nome": "STYVENSON VALENTIM",
-      "partido": "PODE",
-      "uf": "RN",
-      "valor": 566281
-     },
-     {
-      "id": 5783,
-      "nome": "ZENAIDE MAIA",
-      "partido": "PSD",
-      "uf": "RN",
-      "valor": 565952
-     },
-     {
-      "id": 5352,
-      "nome": "ROGÉRIO CARVALHO",
-      "partido": "PT",
-      "uf": "SE",
-      "valor": 565877
-     },
-     {
-      "id": 6340,
-      "nome": "JAIME BAGATTOLI",
-      "partido": "PL",
-      "uf": "RO",
-      "valor": 564846
-     },
-     {
-      "id": 5982,
-      "nome": "ALESSANDRO VIEIRA",
-      "partido": "MDB",
-      "uf": "SE",
-      "valor": 563887
-     },
-     {
-      "id": 5008,
-      "nome": "HUMBERTO COSTA",
-      "partido": "PT",
-      "uf": "PE",
-      "valor": 557456
-     },
-     {
-      "id": 825,
-      "nome": "PAULO PAIM",
-      "partido": "PT",
-      "uf": "RS",
-      "valor": 554202
-     },
-     {
-      "id": 5988,
-      "nome": "SORAYA THRONICKE",
-      "partido": "PSB",
-      "uf": "MS",
-      "valor": 552919
-     },
-     {
-      "id": 5985,
-      "nome": "NELSINHO TRAD",
-      "partido": "",
-      "uf": "",
-      "valor": 548656
-     },
-     {
-      "id": 5926,
-      "nome": "LUCAS BARRETO",
-      "partido": "PSD",
-      "uf": "AP",
-      "valor": 547205
-     },
-     {
-      "id": 6341,
-      "nome": "HAMILTON MOURÃO",
-      "partido": "REPUBLICANOS",
-      "uf": "RS",
-      "valor": 546677
-     },
-     {
-      "id": 285,
-      "nome": "MARCIO BITTAR",
-      "partido": "PL",
-      "uf": "AC",
-      "valor": 544660
-     },
-     {
-      "id": 5917,
-      "nome": "FERNANDO DUEIRE",
-      "partido": "PSD",
-      "uf": "PE",
-      "valor": 543184
-     },
-     {
-      "id": 5998,
-      "nome": "DANIELLA RIBEIRO",
-      "partido": "PP",
-      "uf": "PB",
-      "valor": 530906
-     },
-     {
-      "id": 5385,
-      "nome": "IRAJÁ",
-      "partido": "PSD",
-      "uf": "TO",
-      "valor": 530188
-     }
-    ]
+    "ano": 2027,
+    "total": 0,
+    "lancamentos": 0,
+    "senadoresComGasto": 0,
+    "mediaPorSenador": 0,
+    "ultimaDataDocumento": "",
+    "porMes": [],
+    "porTipo": [],
+    "porPartido": [],
+    "maioresGastos": []
    },
    "folha": {
     "ano": 2026,
-    "mes": 11,
-    "registros": 11301,
-    "bruto": 336173389,
-    "liquido": 236243563,
-    "abateTeto": 15585521,
-    "contrachequesComAbateTeto": 1924
+    "mes": 12,
+    "registros": 20758,
+    "bruto": 418658389,
+    "liquido": 315787570,
+    "abateTeto": 15375682,
+    "contrachequesComAbateTeto": 1895
    },
    "pessoal": {
     "ativos": 6693,
@@ -1907,7 +1612,7 @@
    "terceirizados": 3276,
    "moradia": {
     "imovelFuncional": 63,
-    "auxilioMoradia": 3,
+    "auxilioMoradia": 1,
     "senadores": 84
    }
   },
