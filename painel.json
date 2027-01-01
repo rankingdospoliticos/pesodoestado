@@ -1,41 +1,41 @@
 {
- "geradoEm": "2027-01-01T17:22:58.148Z",
+ "geradoEm": "2027-01-01T23:35:42.586Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2027-01-01T17:23:08.767Z",
-   "duracaoMs": 10618
+   "coletadoEm": "2027-01-01T23:35:52.353Z",
+   "duracaoMs": 9766
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "erro",
    "erro": "HTTP 404 em https://www.camara.leg.br/cotas/Ano-2027.csv.zip",
-   "tentadoEm": "2027-01-01T17:22:58.148Z",
+   "tentadoEm": "2027-01-01T23:35:42.586Z",
    "coletadoEm": "2026-12-31T23:36:12.235Z"
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2027-01-01T17:23:24.181Z",
-   "duracaoMs": 7901
+   "coletadoEm": "2027-01-01T23:36:09.755Z",
+   "duracaoMs": 9499
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2027-01-01T17:23:24.472Z",
-   "duracaoMs": 291
+   "coletadoEm": "2027-01-01T23:36:10.454Z",
+   "duracaoMs": 699
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2027-01-01T17:23:24.578Z",
-   "duracaoMs": 106
+   "coletadoEm": "2027-01-01T23:36:30.802Z",
+   "duracaoMs": 20348
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2027-01-01T17:22:58.148Z"
+   "verificadoEm": "2027-01-01T23:35:42.586Z"
   }
  },
  "dados": {
