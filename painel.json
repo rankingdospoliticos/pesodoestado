@@ -1,41 +1,41 @@
 {
- "geradoEm": "2027-01-01T23:35:42.586Z",
+ "geradoEm": "2027-01-02T06:09:16.299Z",
  "fontes": {
   "bcb": {
    "nome": "Banco Central (SGS)",
    "status": "ok",
-   "coletadoEm": "2027-01-01T23:35:52.353Z",
-   "duracaoMs": 9766
+   "coletadoEm": "2027-01-02T06:09:24.963Z",
+   "duracaoMs": 8663
   },
   "camara": {
    "nome": "Câmara dos Deputados (cota parlamentar)",
    "status": "erro",
    "erro": "HTTP 404 em https://www.camara.leg.br/cotas/Ano-2027.csv.zip",
-   "tentadoEm": "2027-01-01T23:35:42.586Z",
+   "tentadoEm": "2027-01-02T06:09:16.299Z",
    "coletadoEm": "2026-12-31T23:36:12.235Z"
   },
   "senado": {
    "nome": "Senado Federal (dados abertos administrativos)",
    "status": "ok",
-   "coletadoEm": "2027-01-01T23:36:09.755Z",
-   "duracaoMs": 9499
+   "coletadoEm": "2027-01-02T06:09:45.075Z",
+   "duracaoMs": 11859
   },
   "ibge": {
    "nome": "IBGE (população)",
    "status": "ok",
-   "coletadoEm": "2027-01-01T23:36:10.454Z",
-   "duracaoMs": 699
+   "coletadoEm": "2027-01-02T06:09:45.776Z",
+   "duracaoMs": 701
   },
   "bancoMundial": {
    "nome": "Banco Mundial",
    "status": "ok",
-   "coletadoEm": "2027-01-01T23:36:30.802Z",
-   "duracaoMs": 20348
+   "coletadoEm": "2027-01-02T06:09:46.028Z",
+   "duracaoMs": 252
   },
   "emendas": {
    "nome": "Portal da Transparência (emendas)",
    "status": "sem-chave",
-   "verificadoEm": "2027-01-01T23:35:42.586Z"
+   "verificadoEm": "2027-01-02T06:09:16.299Z"
   }
  },
  "dados": {
@@ -1095,7 +1095,7 @@
     "nome": "Meta da taxa Selic",
     "unidade": "% ao ano",
     "ultimo": {
-     "data": "2027-01-01",
+     "data": "2027-01-02",
      "valor": 13.75
     },
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=432"
